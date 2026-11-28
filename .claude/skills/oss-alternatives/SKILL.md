@@ -341,3 +341,14 @@ Details and trial rules in `github-trending-three-nov2`. The nine-rules LinkedIn
 | `twenty` | Self-hosted CRM | Salesforce | Customer data |
 | `readme.so`, `shields.io`, `omatsuri`, `tldraw` | Tiny web tools | Various | Do not paste secrets |
 | `promptfoo`, `langfuse`, `litellm`, `vllm`, `llama.cpp` | LLM app stack | Hosted LLM tooling | See `llm-app-tools-5` |
+
+## Batch 136 (28 November 2026; card figures, pages not read)
+
+| Repo | Does | Care |
+|---|---|---|
+| Termphin | Mobile SSH with alerts | Pro tier for push and sync |
+| Pangolin | Self-hosted tunnel plus SSO | Young; exposes home apps |
+| Copyparty | One-file file server | Dated UI |
+| Atuin, direnv, btop, Starship, jq | Terminal tools | Atuin history may hold secrets |
+| Vikunja | Task manager | Self-host or EU cloud |
+| WeKnora, Maestro, MiroFish, ArtCraft, BambooAI | AI projects | See `homelab-and-free-tools-nov28` |
