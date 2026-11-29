@@ -6255,3 +6255,7 @@ Input: a pasted "60 Sales Agents for Claude" graphic and 40 images (one repeat s
 ## Batch 137 (29 November 2026)
 
 Input: 3 zips (130 files, 103 unique images; no duplicates of earlier batches): presentation prompts, 11-step data analysis, research prompt decks, photo-edit prompts, AI income ideas, 8 Claude skills, design trends, Greek prompt cards. Added skills `presentation-prompts-7`, `data-analysis-11-steps`, `research-prompts-paper-analysis`, `photo-edit-prompts-5`, `ai-income-ideas-nov29`, `claude-skills-8-promptifex`; commands `/paper-analysis`, `/analysis-11`; `docs/batch-137-prompts.md`. Greek VPN, UbeCast and "Claude OS" sales slides skipped as ads. No repo pages read; no templates or themes.
+
+## Batch 138 (29 November 2026)
+
+Input: five pasted graphics: LinkedIn profile mistakes, GTM Dashboard 23 metrics, LinkedIn Client Acquisition Playbook (88 skills), Europe's GTM startup map, Ryze agentic marketing one-pager. Added skills `linkedin-profile-mistakes-8`, `gtm-dashboard-23-metrics`, `linkedin-client-playbook-88`, `europe-gtm-startup-map`, `agentic-marketing-one-page`. Vendor claims unverified; no templates or themes.

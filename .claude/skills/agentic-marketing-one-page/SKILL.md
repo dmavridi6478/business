@@ -1,0 +1,8 @@
+---
+name: agentic-marketing-one-page
+description: Summary of Ryze AI's "Agentic marketing in one page" sheet (40 agents, 16 metrics, 24 guardrails, one real run) covering the five-layer stack, agentic ladder, anatomy of an agent, prompt versus automation versus agent, 30-day build, agent teams for Google Ads, Meta Ads, SEO and AI search, weekly calendar, delegation matrix, guardrails checklist and CMO checklist, with what is legible and what is not. Use when planning an agent team for paid media and SEO with approvals.
+---
+# Agentic marketing in one page (Batch 138)
+A 16-panel poster by Ryze AI ("comment Agents to get the guide"; vendor lead-capture). Panels at poster size were too small to read in full; the titles and structure were legible.
+Panels: 5-layer agentic marketing stack; where you are on the agentic ladder (five rungs); anatomy of an AI agent (role, data, rules, output, cadence); prompt, automation or agent and "the 10 rules"; build your first agent in 30 days; Google Ads versus Meta Ads versus SEO versus AI search; the Google Ads agent team; the Meta Ads agent team; the SEO agent team; the AI search (GEO) agent team; a real run, the weekly click-loss report; the 16 metrics your agents watch; the agent delegation matrix (automate, approve, drop, keep human); the weekly agent calendar (Monday to Friday); the agent guardrails checklist (money, access, content, records); the agentic CMO checklist.
+Use the structure, not the vendor's numbers: define each agent by role, data, rules, output and cadence; start read-only; approvals for spend changes; log every action; no autonomous budget increases. Related: `agentic-marketing-levels`, `mkt-*` agents, `governed-marketing-team`, `claude-marketing-department-48`, `adspirer`.
