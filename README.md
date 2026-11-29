@@ -6181,3 +6181,17 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 **Source problems:** crossdesk is printed as GPL-3.0 but its file is LGPL-3.0; last30days is 70.6K in one carousel and 76,232 in another; REA shows 470K stars (unverified); one repo path is wrong; the system-prompts repo has no LICENSE file; the "GTA 6 PC" project is not playable and fake downloads carry malware.
 
 **Not done:** nothing installed, cloned, built or connected; no follows or comments; no command, template or theme; the Agent Archive account question is still open and its server now returns 402 Payment required.
+
+## Batch 119 — one zip of 37 images (29 November 2026)
+
+**Report:** Batch 119 Intake Report (`Artifacts/business/batch-123-intake-report.html`; the published link is in the pull request).
+
+**Sources:** four TikTok creators' carousels about GitHub repos: @buildwithneej "5 GitHub repos everyone starred this week" (week of Nov 6), @mapplebox.com "6 free apps that replace your subscriptions", @will.ai.m "Cancel Adobe, 5 free tools" and @promptifex "GitHub is hiding insane AI money-making tools".
+
+**Added:** skills `buildwithneej-5-repos-everyone-starred-nov-6`, `mapplebox-6-free-apps-replace-your-subscriptions`, `willaim-cancel-adobe-5-free-tools`, `promptifex-7-github-tools-marketing-crm-billing-saas`. Licences for 23 repos were read from the repos' own files.
+
+**Already existed, not duplicated:** Immich, Nextcloud, Actual Budget, Docmost, Listmonk, Vaultwarden, Krita, Stirling-PDF, OpenCut, Penpot, Marketing Skills, Papermark and Scrapling appear in earlier skills; the new skills add licences and cautions.
+
+**Source problems:** the promptifex dashboards are illustrations with invented data and the "money-making" title has no earnings evidence; "do the same jobs" overstates Krita, Penpot and OpenCut; Papermark and Stirling-PDF are open-core; craft-anything is early alpha and copying existing apps raises copyright questions; star counts could not be re-checked.
+
+**Not done:** nothing installed, cloned, hosted, scraped or sent; no comment ("REPO"), follow or DM; no command, template or theme; the Agent Archive account question is still open.
