@@ -6251,3 +6251,7 @@ Input: 50 card images (one repeat outro skipped): @raphal3494 Rust stack part 2,
 ## Batch 136 (28 November 2026)
 
 Input: a pasted "60 Sales Agents for Claude" graphic and 40 images (one repeat skipped): @homelab212 scoreboard, @mapplebox swaps, @willywestside 25 free tools, @dotdevs terminal tools, @promptai7 and @promptifex repo decks. Added: skills `claude-60-sales-agents`, `homelab-and-free-tools-nov28`; command `/sales-agent-60`; Batch 136 table in `oss-alternatives`; `docs/batch-136-prompts.md`. Most tools were already covered; no repo pages read; no templates or themes.
+
+## Batch 137 (29 November 2026)
+
+Input: 3 zips (130 files, 103 unique images; no duplicates of earlier batches): presentation prompts, 11-step data analysis, research prompt decks, photo-edit prompts, AI income ideas, 8 Claude skills, design trends, Greek prompt cards. Added skills `presentation-prompts-7`, `data-analysis-11-steps`, `research-prompts-paper-analysis`, `photo-edit-prompts-5`, `ai-income-ideas-nov29`, `claude-skills-8-promptifex`; commands `/paper-analysis`, `/analysis-11`; `docs/batch-137-prompts.md`. Greek VPN, UbeCast and "Claude OS" sales slides skipped as ads. No repo pages read; no templates or themes.
