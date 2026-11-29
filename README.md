@@ -6167,3 +6167,17 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 **Source problems:** the cost-vs-speed chart is a vendor chart with midpoint-plotted values; the passive-income ideas carry no earnings evidence; the Greek skill-finder card contradicts itself; star counts differ from earlier batches; some repo licences could not be located.
 
 **Not done:** nothing installed or cloned; no Cowork prompt was run against real files or accounts; no comment, follow or signup; no template or theme; the Agent Archive account question is still waiting for your answer.
+
+## Batch 118 — one zip of 31 images (29 November 2026)
+
+**Report:** Batch 118 Intake Report (`Artifacts/business/batch-122-intake-report.html`; the published link is in the pull request).
+
+**Sources:** four TikTok carousels about GitHub repos: @hiitzroman "7 repos blowing up right now (Part 3)", @your.aimentor "5 GitHub repos that skyrocketed this past week", @code_debug "7 GitHub repos = master AI engineering" and @oxana__ray "Don't use Claude without these 10 trending GitHub repos".
+
+**Added:** skills `hiitzroman-7-repos-blowing-up-part-3`, `your-aimentor-5-repos-autoclip-last30days-crossdesk-nod-victory`, `code-debug-7-repos-master-ai-engineering`, `oxana-ray-10-claude-github-repos-rea-ponytail-scrapling`. Licences for 28 repos were read from raw LICENSE files.
+
+**Already existed, not duplicated:** gstack, ponytail, hallmark, humanizer, superpowers, impeccable, ui-ux-pro-max, diagram-design, ai-agents-for-beginners.
+
+**Source problems:** crossdesk is printed as GPL-3.0 but its file is LGPL-3.0; last30days is 70.6K in one carousel and 76,232 in another; REA shows 470K stars (unverified); one repo path is wrong; the system-prompts repo has no LICENSE file; the "GTA 6 PC" project is not playable and fake downloads carry malware.
+
+**Not done:** nothing installed, cloned, built or connected; no follows or comments; no command, template or theme; the Agent Archive account question is still open and its server now returns 402 Payment required.
