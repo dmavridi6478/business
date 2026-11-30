@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doodle Red Underline - Theme</title>
+<style>
+  /* THEME: Doodle Red Underline (derived from the @martiendejong_dev Claude-repo carousel, 30 November 2026)
+     Use for: "N free tools for X" explainers, one tool per section, plain-language risk notes. Light default; dark on [data-theme="dark"] or prefers-color-scheme.
+     Pairs with Artifacts/templates/repo-doodle-card-handwritten.html. */
+  :root { --bg: #ffffff; --surface: #f6f6f4; --border: #d9d9d4; --text: #111111; --muted: #444444; --red: #e23a2e; --blue: #2a63e6; --yellow: #f6d23a;
+    --hand: 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', cursive; --font: Aptos, 'Segoe UI', Arial, sans-serif; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #14161a; --surface: #1c1f25; --border: #323640; --text: #f3f3f3; --muted: #c9c9c9; } }
+  :root[data-theme="dark"] { --bg: #14161a; --surface: #1c1f25; --border: #323640; --text: #f3f3f3; --muted: #c9c9c9; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font); padding: 48px 20px; min-height: 100vh; }
+  main { max-width: 760px; margin: 0 auto; display: grid; gap: 18px; }
+  h1 { font: 400 clamp(36px, 8vw, 60px)/1.05 var(--hand); } h1::after { content: ""; display: block; width: 55%; height: 5px; background: var(--red); border-radius: 4px; margin-top: 10px; transform: rotate(-.6deg); }
+  .tool { background: var(--surface); border: 2px solid var(--text); border-radius: 22px 18px 24px 16px; padding: 16px 18px; }
+  .tool h2 { font: 400 26px var(--hand); } .tool p { color: var(--muted); margin-top: 6px; font-size: 15px; line-height: 1.45; }
+  .tag { display: inline-block; background: var(--yellow); color: #111; border: 2px solid #111; border-radius: 999px; font: 700 12px var(--font); padding: 2px 10px; margin-top: 8px; }
+  .meta { color: var(--blue); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>8 free repos for Claude</h1>
+  <div class="tool"><h2>Skills Janitor</h2><p>Shows which skills take up context and lets you remove them. It deletes: back up first.</p><span class="tag">MIT</span></div>
+  <div class="tool"><h2>Token Optimizer</h2><p>Finds wasted tokens. Not free for business use.</p><span class="tag">PolyForm Noncommercial</span></div>
+  <p class="meta">Licences read from each repo, 30 November 2026.</p>
+</main>
+</body>
+</html>

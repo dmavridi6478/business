@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Repo Doodle Card (handwritten)</title>
+<style>
+  /* =====================================================
+     TEMPLATE: Repo Doodle Card, handwritten
+     Based on the @martiendejong_dev "8 free GitHub repos you should install on Claude" carousel (30 November 2026):
+     white ground, a hand-lettered title with a red or blue marker underline, a one-line promise, a dark GitHub screenshot,
+     a black-and-white doodle in the lower half with one yellow or blue accent, and a two-line caption.
+     Size: 1104x1380 (4:5). One tool per card. Do not print a star count you have not checked; state the licence you read.
+     Customise: title, promise, screenshot, doodle caption, licence line.
+     ===================================================== */
+  :root {
+    --bg: #ffffff; --ink: #111111; --muted: #3a3a3a; --red: #e23a2e; --blue: #2a63e6; --yellow: #f6d23a; --shot: #12151b;
+    --hand: 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive; --sans: Aptos, 'Segoe UI', Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #14161a; --ink: #f3f3f3; --muted: #cfcfcf; --shot: #0b0d11; } }
+  :root[data-theme="dark"] { --bg: #14161a; --ink: #f3f3f3; --muted: #cfcfcf; --shot: #0b0d11; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #777; display: grid; justify-items: center; padding: 30px 0; }
+  .card { width: 1104px; height: 1380px; background: var(--bg); color: var(--ink); position: relative; overflow: hidden; text-align: center; font-family: var(--hand); }
+  h1 { position: absolute; top: 80px; left: 60px; right: 60px; font-size: 84px; font-weight: 400; line-height: 1.05; }
+  h1::after { content: ""; display: block; height: 6px; width: 62%; margin: 14px auto 0; background: var(--red); border-radius: 4px; transform: rotate(-.6deg); }
+  .promise { position: absolute; top: 215px; left: 90px; right: 90px; font-size: 56px; line-height: 1.2; }
+  .shot { position: absolute; top: 410px; left: 115px; right: 115px; height: 440px; border-radius: 18px; background: var(--shot); box-shadow: 0 8px 30px rgba(0,0,0,.25); display: grid; place-items: center; color: #9aa3b2; font: 28px var(--sans); }
+  .doodle { position: absolute; top: 880px; left: 150px; right: 150px; height: 300px; border: 5px solid var(--ink); border-radius: 36px 30px 40px 28px; display: grid; place-items: center; font-size: 36px; color: var(--muted); }
+  .doodle b { position: absolute; right: 40px; top: 40px; width: 74px; height: 74px; background: var(--yellow); border: 5px solid var(--ink); border-radius: 50%; }
+  .cap { position: absolute; left: 70px; right: 70px; bottom: 70px; font-size: 44px; line-height: 1.22; }
+  .lic { position: absolute; left: 0; right: 0; bottom: 20px; font: 600 24px var(--sans); color: var(--blue); }
+</style>
+</head>
+<body>
+<section class="card" aria-label="Doodle card">
+  <h1>Tool name</h1>
+  <p class="promise">What it does for you in one line.</p>
+  <div class="shot">dark repository screenshot</div>
+  <div class="doodle"><b></b>hand-drawn illustration of the idea</div>
+  <p class="cap">Two short lines saying what it catches, saves or checks.</p>
+  <div class="lic">Licence read from the repo: MIT</div>
+</section>
+</body>
+</html>

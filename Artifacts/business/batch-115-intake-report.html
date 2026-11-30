@@ -1,0 +1,147 @@
+<title>Batch 111 Intake Report</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  /* Layout: a single formal report column; summary first, evidence tables after, open decisions last. */
+  :root { --bg: #f6f8f6; --surface: #ffffff; --fg: #14201a; --muted: #4a5a50; --line: #cdd8d0; --accent: #1f6b45; --warn: #9a4b00; --warnbg: #fbefe0;
+    --font: Aptos, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; --mono: 'Cascadia Mono', Consolas, 'SFMono-Regular', monospace; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #0e1612; --surface: #15211a; --fg: #e8f0ea; --muted: #a9bdb0; --line: #2c4034; --accent: #6fd39b; --warn: #f0b36a; --warnbg: #2a2014; color-scheme: dark; } }
+  :root[data-theme="dark"] { --bg: #0e1612; --surface: #15211a; --fg: #e8f0ea; --muted: #a9bdb0; --line: #2c4034; --accent: #6fd39b; --warn: #f0b36a; --warnbg: #2a2014; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 11pt; line-height: 1.5; padding-block: 36px 56px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  main { max-width: 980px; margin: 0 auto; display: grid; gap: 22px; min-width: 0; }
+  h1 { font-size: 32pt; line-height: 1.08; letter-spacing: -.01em; text-wrap: balance; }
+  h2 { font-size: 14pt; margin-top: 8px; border-bottom: 2px solid var(--accent); padding-bottom: 4px; }
+  h3 { font-size: 11pt; margin-top: 4px; }
+  p, li { max-width: 78ch; } ul { padding-left: 1.2em; display: grid; gap: 4px; }
+  .meta { color: var(--muted); font-size: 10pt; }
+  .callout { background: var(--warnbg); border-left: 5px solid var(--warn); padding: 12px 16px; border-radius: 4px; display: grid; gap: 6px; }
+  .callout b { color: var(--warn); }
+  .scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 10pt; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: top; }
+  th { background: var(--bg); font-size: 10pt; }
+  tr:last-child td { border-bottom: 0; }
+  code { font-family: var(--mono); font-size: 9.5pt; background: var(--bg); padding: 1px 5px; border-radius: 3px; }
+  pre { font-family: var(--mono); font-size: 9.5pt; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 12px; white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
+</style>
+<main>
+  <header>
+    <p class="meta">Business intake report &middot; 30 November 2026 &middot; Batch 111</p>
+    <h1>Batch 111 Intake Report</h1>
+    <p class="meta">Source: one iCloud archive (16 images, 2 videos) plus one attached video. Nothing was installed and no connector was registered.</p>
+  </header>
+
+  <section>
+    <h2>1. Executive summary</h2>
+    <div class="callout">
+      <p><b>Four licence facts the sources leave out or get wrong.</b></p>
+      <ul>
+        <li><b>Token Optimizer is not free for business use.</b> Its licence is PolyForm Noncommercial 1.0.0. A small-business permission covers only an organisation with fewer than 5 people and under US$20,000 revenue a month. The slide shows only &ldquo;License, licenses found&rdquo;.</li>
+        <li><b>Lemo-Opuscar is MIT only for its code.</b> The Markdown that holds the skill&rsquo;s guidance is CC BY-NC 4.0. Films you make for clients are allowed by an extra permission; sharing or selling the docs is not.</li>
+        <li><b>short-video-factory is AGPL-3.0.</b> Modifying it and offering it to others over a network obliges you to publish your changes.</li>
+        <li><b>PlantUML is not &ldquo;LGPL-3.0&rdquo; only.</b> The repository&rsquo;s root licence is GPL-3.0 and the README offers GPL, LGPL, Apache, EPL or MIT to choose from.</li>
+      </ul>
+    </div>
+    <ul>
+      <li>All star counts come from the slides and were not re-checked (GitHub&rsquo;s API is out of reach in this session).</li>
+      <li>The three videos were read from frames only; no audio transcript was available. In the content-factory video, five of ten repositories were identifiable.</li>
+      <li>Static scans of the skill, plugin and hook folders gave high scores to three tools and timed out on a fourth. These scores over-state risk for documentation-heavy repositories; they are reported, not suppressed, and none clears anything.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. What the batch contained</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Source</th><th>Items</th><th>Created from it</th></tr></thead>
+      <tbody>
+        <tr><td>@dotdevs carousel (9 slides)</td><td>5 sketching projects</td><td>Skill <code>dotdevs-sketching-5-repos-nov-2026</code>, command <code>/sketch-pick</code></td></tr>
+        <tr><td>@martiendejong_dev carousel (10 slides)</td><td>8 repositories for Claude</td><td>Skill <code>martien-8-claude-repos-nov-2026</code>, command <code>/claude-repos8-pick</code></td></tr>
+        <tr><td>Video, 44 s (@theromanknox)</td><td>Lemo-Opuscar film styles</td><td>Skill <code>lemo-opuscar-film-styles-nov-2026</code>, command <code>/film-style-pick</code></td></tr>
+        <tr><td>Video, 52 s (@morenicksaraev)</td><td>&ldquo;10 repos for an AI content factory&rdquo;</td><td>Skill <code>ai-content-factory-repos-video-nov-2026</code></td></tr>
+        <tr><td>Video, 107 s (@valohaiai)</td><td>Small models for a phone</td><td>Report section 7 only (no skill: nothing to run, thin evidence)</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>3. The five sketching projects</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Project</th><th>Slide star count</th><th>Licence (read)</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td>draw.io (<code>jgraph/drawio</code>)</td><td>9,487</td><td>Apache-2.0</td><td>Privacy depends on where you save: local or your own storage</td></tr>
+        <tr><td>Mermaid (<code>mermaid-js/mermaid</code>)</td><td>91,171</td><td>MIT</td><td>Slide also shows a paid-editor promo and a v13 proof of concept</td></tr>
+        <tr><td>Graphite (<code>GraphiteEditor/Graphite</code>)</td><td>27,987</td><td>Slide says Apache-2.0; LICENSE file not found at the raw paths tried (unverified)</td><td>Slide says alpha</td></tr>
+        <tr><td>Rough.js (<code>rough-stuff/rough</code>)</td><td>21,405</td><td>MIT</td><td>A small drawing library, not an editor</td></tr>
+        <tr><td>PlantUML (<code>plantuml/plantuml</code>)</td><td>13,429</td><td>Root LICENSE GPL-3.0; README offers GPL, LGPL, Apache, EPL, MIT</td><td>Choose the licence that suits your use</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>4. The eight Claude repositories</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Tool</th><th>Licence (read)</th><th>Main risk</th><th>Scan</th></tr></thead>
+      <tbody>
+        <tr><td>Claude Code Router<br><code>musistudio/claude-code-router</code></td><td>MIT</td><td>Prompts and code go to other providers</td><td>Not scanned</td></tr>
+        <tr><td>Token Optimizer<br><code>alexgreensh/token-optimizer</code></td><td><b>PolyForm Noncommercial 1.0.0</b> plus small-business permission</td><td>Licence excludes most business use</td><td>Timed out (409 files): unscanned</td></tr>
+        <tr><td>Keploy<br><code>keploy/keploy</code></td><td>Apache-2.0</td><td>Records real traffic; privileged-container use in its docs</td><td>100/100 CRITICAL (config files and docs)</td></tr>
+        <tr><td>Squeez<br><code>claudioemmanuel/squeez</code></td><td>Apache-2.0</td><td>Rewrites tool output Claude sees</td><td>100/100 CRITICAL (7,000-line changelog)</td></tr>
+        <tr><td>Snyk Agent Scan<br><code>snyk/agent-scan</code></td><td>Apache-2.0</td><td>Reads your agent configuration; what it sends was not established</td><td>Not scanned</td></tr>
+        <tr><td>SkillSpector (NVIDIA)</td><td>Apache-2.0 (slide)</td><td>Over-scores whole repositories</td><td>Already in use under the standing rule</td></tr>
+        <tr><td>Promptfoo<br><code>promptfoo/promptfoo</code></td><td>MIT</td><td>Test only systems you own</td><td>Not scanned</td></tr>
+        <tr><td>Skills Janitor<br><code>khendzel/skills-janitor</code></td><td>MIT</td><td>Deletes skills and can change MCP configuration</td><td>87/100 CRITICAL (changelog quotes attack phrases)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta">Scanner: SkillSpector, static mode, 30 November 2026, skill, plugin or hook folders only. A high score on documentation that quotes attack phrases is a known over-score; it is still reported.</p>
+  </section>
+
+  <section>
+    <h2>5. Lemo-Opuscar: licence as written</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Material</th><th>Licence</th><th>Consequence</th></tr></thead>
+      <tbody>
+        <tr><td>Code</td><td>MIT</td><td>Free to use and change</td></tr>
+        <tr><td>All Markdown docs, including each style&rsquo;s guide and the skill&rsquo;s own text; image prompts</td><td>CC BY-NC 4.0</td><td>Non-commercial. Extra permission: you and the people on your film may follow and adapt them for your own films, client films included; you may not share or sell them</td></tr>
+        <tr><td>Demo films, posters, stills</td><td>CC BY 4.0</td><td>Credit &ldquo;Lemo-Opuscar by Lemomo (LemoLab)&rdquo; with a link and the licence name</td></tr>
+        <tr><td>The Anthropic mascot, six narration tracks, third-party marks</td><td>No licence given</td><td>Needs separate permission</td></tr>
+      </tbody>
+    </table></div>
+    <p>The licence notes that copyright moved on 23 November 2026 to SecondFirst Pty Ltd, trading as LemoLab. The video says the full setup guide is behind a comment-and-message gate on a creator&rsquo;s community page; it was not obtained. The install line shown, <code>claude plugin install lemo-opuscar@lemolab</code>, was not run. Its setup script installs Node packages, a headless Chromium and a Python environment. Scan result for the plugin and skills folders: 86/100 CRITICAL, mostly documentation and unpinned dependency lists.</p>
+  </section>
+
+  <section>
+    <h2>6. The AI content-factory video</h2>
+    <p>Five of ten repositories were identifiable. Number one is <code>ScrapeCreators/social-media-research-skills</code> (MIT; scan 7/100 LOW, one unpinned <code>npx</code> reference; it runs on a paid scraping service). Number four is <code>YILS-LIN/short-video-factory</code> (AGPL-3.0). A voice tool named Kokoro, a transcript-based hook writer, a long-video clipper and a social-post agent appear without a repository name. Repositories seven to ten were not visible.</p>
+  </section>
+
+  <section>
+    <h2>7. The phone-models video</h2>
+    <p>Three model identifiers read from the frames were checked on Hugging Face. They exist; the narration was not heard, so the video&rsquo;s own claims are unverified.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Model</th><th>Licence</th><th>Size listed</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td><code>google/gemma-4-E2B-it</code></td><td>Apache-2.0</td><td>5.12 billion parameters listed</td><td>The &ldquo;E2B&rdquo; name refers to an effective 2 billion; check memory use on your phone</td></tr>
+        <tr><td><code>LiquidAI/LFM3-1.7B</code></td><td>&ldquo;other&rdquo; (custom licence)</td><td>1.73 billion</td><td>Read the model&rsquo;s licence before commercial use</td></tr>
+        <tr><td><code>openbmb/MiniCPM-V-4.7-35B-A3B</code></td><td>Apache-2.0</td><td>35.2 billion total, mixture of experts</td><td>Tagged on-device and lightweight, but the total size is large for a phone</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>8. Open decisions and what was not done</h2>
+    <ul>
+      <li>Nothing was installed. Installing on your own machine is a separate step: <code>scripts/batch114-install.sh</code> scans first and asks before each step.</li>
+      <li>No agent was built and no connector installed: the sources contain no agent guide and no connector reference.</li>
+      <li>Unverified: all star counts, the Graphite licence file, Snyk Agent Scan&rsquo;s data handling, five of ten content-factory repositories, and every spoken claim in the three videos.</li>
+      <li>Decision for you: does any of this touch client work? If so, Token Optimizer and the Lemo-Opuscar docs need the licence terms above, not the videos&rsquo; wording.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>9. Prompts to copy and paste</h2>
+    <pre>Using the skill martien-8-claude-repos-nov-2026, which of the eight repos fits this goal: [your goal]? Give the licence as read, the main risk and the scan status. Recommend at most two and say what you could not verify.</pre>
+    <pre>Using the skill lemo-opuscar-film-styles-nov-2026, can I use Lemo-Opuscar for a paid film for a client? Quote the licence rules that apply and what credit line I must use.</pre>
+    <pre>Using the skill dotdevs-sketching-5-repos-nov-2026, draw this as a Mermaid diagram and tell me whether it is safe to paste into an online editor: [describe the system].</pre>
+  </section>
+</main>
