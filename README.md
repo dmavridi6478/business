@@ -6072,6 +6072,14 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 
 **Follow-up (14 October 2026): the 50 B2B sales skills are written and tested.** `b2b-sales-01-...` to `b2b-sales-50-...` plus `b2b-sales-standard`. Structure check 50 of 50; behavioural run 56 cases, 36 pass the strict output checker and 20 fail on untagged derived numbers or checker limits, none on an invented fact. Details, checker changes and SkillSpector findings: `docs/b2b-sales-skills-test-report.md`. Prismical's repo was found: `amicalhq/prismical`, MIT (confirm it is the one on the slide; the slide shows no URL).
 
+### Batch 111 — iCloud Photos, one archive (16 images, 2 videos) plus one attached video (30 November 2026)
+
+**Report:** [Batch 111 Intake Report](https://claude.ai/artifact/HvuU4gLVxocbDRSXhFKn4t) (`Artifacts/business/batch-115-intake-report.html`). Action plan: `docs/batch-111-action-plan.md`; prompts: `docs/batch-111-prompts.md`.
+
+- Skills: `dotdevs-sketching-5-repos-nov-2026`, `martien-8-claude-repos-nov-2026`, `lemo-opuscar-film-styles-nov-2026`, `ai-content-factory-repos-video-nov-2026`. Commands: `/sketch-pick`, `/claude-repos8-pick`, `/film-style-pick`.
+- Templates `repo-card-dotgrid-green`, `repo-doodle-card-handwritten`; themes `theme-dotdevs-green-dots`, `theme-doodle-red-underline`. User-run `scripts/batch114-install.sh` (scans first, asks before each step, installs nothing itself).
+- Findings: Token Optimizer is PolyForm Noncommercial (not free for business); Lemo-Opuscar is MIT for code only (docs CC BY-NC 4.0); short-video-factory is AGPL-3.0; PlantUML's root licence is GPL-3.0 with several choices. Star counts are the slides' and unchecked; the videos were read from frames only. Nothing was installed; no agent or connector was built because the sources contain neither.
+
 **Sources:** @modelsignal ("Save $6,846/year", Part 9; 14 images), @replace.so ("6 GitHub repos so good they shouldn't be free"; 6), @githubnow (second briefing of 13 October 2026; 5), and two chat infographics: "Machine Learning Algorithms" cheatsheet and Prosp "Claude Skills for B2B Sales".
 
 **Added:** skills `oss-swap-savings-table-12-part9`, `replace-so-six-repos-oct-2026`, `github-briefing-oct13-rea-freellmapi-substrate`, `ml-algorithms-cheatsheet-16`, `claude-skills-b2b-sales-50-map`; commands `/ml-algo-pick` and `/b2b-sales-skill` (and `/swap-savings`, `/briefing-oct13-pick` extended); agent `b2b-sales-stage-router`; design templates `cheatsheet-table-navy-matrix`, `skill-folder-explorer-dark`, `repo-pick-card-pixel-grid-dark` and theme `theme-claude-orange-night`; user-run `scripts/batch113-install.sh`.
