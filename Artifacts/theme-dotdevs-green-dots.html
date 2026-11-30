@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dotdevs Green Dots - Theme</title>
+<style>
+  /* THEME: Dotdevs Green Dots (derived from the @dotdevs GitHub carousels, 30 November 2026)
+     Use for: repo lists, "N projects for X" pages, licence tables. Dark default; light variant on [data-theme="light"] or prefers-color-scheme.
+     Pairs with Artifacts/templates/repo-card-dotgrid-green.html. */
+  :root { --bg: #0a1a12; --surface: #11341f; --border: #2c4a37; --text: #ffffff; --muted: #c6d9cc; --accent: #7be3a0; --pill: #2c4a37; --radius: 14px;
+    --font: Aptos, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; --mono: 'Cascadia Mono', Consolas, 'SFMono-Regular', monospace; }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #eef6f0; --surface: #ffffff; --border: #b9d6c2; --text: #0a1a12; --muted: #2f5240; --accent: #146c3c; --pill: #cfe5d6; } }
+  :root[data-theme="light"] { --bg: #eef6f0; --surface: #ffffff; --border: #b9d6c2; --text: #0a1a12; --muted: #2f5240; --accent: #146c3c; --pill: #cfe5d6; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(rgba(255,255,255,.06) 2px, transparent 2.5px) 0 0 / 38px 38px, var(--bg); color: var(--text); font-family: var(--font); padding: 48px 20px; min-height: 100vh; }
+  main { max-width: 760px; margin: 0 auto; display: grid; gap: 16px; }
+  .kicker { font: 700 12px var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+  h1 { font-size: clamp(32px, 7vw, 54px); font-weight: 800; letter-spacing: -.02em; line-height: 1.05; }
+  .row { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
+  .row b { font-size: 17px; } .row small { display: block; color: var(--muted); font: 13px var(--mono); margin-top: 4px; }
+  .lic { font: 600 12px var(--mono); border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; padding: 3px 12px; }
+  .meta { color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">5 projects for sketching</div>
+  <h1>Draw it as text, or by hand.</h1>
+  <div class="row"><div><b>Mermaid</b><small>github.com/mermaid-js/mermaid</small></div><span class="lic">MIT</span></div>
+  <div class="row"><div><b>draw.io</b><small>github.com/jgraph/drawio</small></div><span class="lic">Apache-2.0</span></div>
+  <div class="row"><div><b>PlantUML</b><small>github.com/plantuml/plantuml</small></div><span class="lic">GPL-3.0 or choose</span></div>
+  <p class="meta">Licences read from each repo's LICENSE and README, 30 November 2026.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Repo Card (dot grid, green)</title>
+<style>
+  /* =====================================================
+     TEMPLATE: Repo Card, dot grid green
+     Based on the @dotdevs "5 GitHub projects for sketching" carousel (30 November 2026):
+     deep green vertical gradient with a faint dot grid, a rounded app icon beside a star count, a large white name,
+     a browser-window screenshot, a one-line description, a licence pill and the github path in monospace.
+     Size: 1080x1920 (9:16). One repo per card; duplicate .card. Do not print a star count you have not checked.
+     Customise: icon, star count, name, screenshot, description, licence, path.
+     ===================================================== */
+  :root {
+    --bg1: #0a1a12; --bg2: #11341f; --dot: rgba(255,255,255,.07); --ink: #ffffff; --muted: #d7e4da; --pill: #2c4a37; --window: #ffffff;
+    --sans: Aptos, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; --mono: 'Cascadia Mono', Consolas, 'SFMono-Regular', monospace;
+  }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg1: #e9f3ec; --bg2: #cfe5d6; --dot: rgba(10,26,18,.10); --ink: #0a1a12; --muted: #234431; --pill: #b9d6c2; } }
+  :root[data-theme="light"] { --bg1: #e9f3ec; --bg2: #cfe5d6; --dot: rgba(10,26,18,.10); --ink: #0a1a12; --muted: #234431; --pill: #b9d6c2; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; display: grid; justify-items: center; padding: 30px 0; font-family: var(--sans); }
+  .card { width: 1080px; height: 1920px; position: relative; overflow: hidden; color: var(--ink); text-align: center;
+    background: radial-gradient(var(--dot) 3px, transparent 3.5px) 0 0 / 54px 54px, linear-gradient(180deg, var(--bg1), var(--bg2) 55%, var(--bg1)); }
+  .id { position: absolute; top: 450px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 28px; font-size: 52px; }
+  .icon { width: 94px; height: 94px; border-radius: 22px; background: #fff; border: 4px solid #fff; display: grid; place-items: center; color: #111; font-weight: 800; font-size: 40px; }
+  h1 { position: absolute; top: 550px; left: 0; right: 0; font-size: 100px; font-weight: 800; letter-spacing: -.03em; }
+  .win { position: absolute; top: 700px; left: 120px; right: 120px; height: 500px; border-radius: 26px; background: var(--window); box-shadow: 0 30px 70px rgba(0,0,0,.45); overflow: hidden; }
+  .win .bar { height: 46px; background: #ececf1; display: flex; align-items: center; gap: 10px; padding: 0 20px; } .win .bar i { width: 14px; height: 14px; border-radius: 50%; background: #c9c9d2; }
+  .win .shot { height: calc(100% - 46px); display: grid; place-items: center; color: #777; font-size: 30px; }
+  .desc { position: absolute; top: 1230px; left: 160px; right: 160px; font-size: 54px; font-weight: 600; line-height: 1.22; color: var(--muted); }
+  .lic { position: absolute; top: 1440px; left: 50%; transform: translateX(-50%); border: 3px solid var(--pill); border-radius: 14px; padding: 12px 34px; font: 500 44px var(--mono); }
+  .path { position: absolute; top: 1560px; left: 0; right: 0; font: 600 44px var(--mono); }
+  .by { position: absolute; right: 54px; top: 1650px; font-size: 44px; opacity: .9; }
+</style>
+</head>
+<body>
+<section class="card" aria-label="Repo card">
+  <div class="id"><span class="icon">D</span><span>&#9733; 0,000</span></div>
+  <h1>Repo name</h1>
+  <div class="win"><div class="bar"><i></i><i></i><i></i></div><div class="shot">screenshot of the project page</div></div>
+  <p class="desc">One line saying what it does, in plain words</p>
+  <div class="lic">License: MIT</div>
+  <div class="path">github.com/owner/repo</div>
+  <div class="by">@handle</div>
+</section>
+</body>
+</html>
