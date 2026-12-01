@@ -6195,3 +6195,17 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 **Source problems:** the promptifex dashboards are illustrations with invented data and the "money-making" title has no earnings evidence; "do the same jobs" overstates Krita, Penpot and OpenCut; Papermark and Stirling-PDF are open-core; craft-anything is early alpha and copying existing apps raises copyright questions; star counts could not be re-checked.
 
 **Not done:** nothing installed, cloned, hosted, scraped or sent; no comment ("REPO"), follow or DM; no command, template or theme; the Agent Archive account question is still open.
+
+## Batch 120 — one zip of 15 images (1 December 2026)
+
+**Report:** Batch 120 Intake Report (`Artifacts/business/batch-124-intake-report.html`; the published link is in the pull request).
+
+**Sources:** @promptifex "Website design prompts for Claude, Part 3" (10 slides, six prompts) and the @githubnow 1 December 2026 briefing (hyperframes, magpie, CLI-Anything).
+
+**Added:** skills `promptifex-website-design-prompts-claude-part-3` (all six prompts word for word), `githubnow-3-repos-1-dec-2026`; command `/website-design-prompt` (pick prompt 1 to 6, asks for missing inputs, flags prompt 6 as copying an existing design).
+
+**Already existed, not duplicated:** the `hyperframes` skill; CLI-Anything appears in earlier briefings.
+
+**Source problems:** the prompts are generic briefs sold as secret ("why it's elite" is marketing); magpie's plan pooling and quota fallback may breach AI providers' terms and it handles your keys; prompt 6 recreates existing designs; star counts could not be re-checked.
+
+**Not done:** nothing installed, run, starred or commented; no DM sent for "Claude Web Prompts 3"; no template or theme; the Agent Archive account question is still open and its server still returns 402 Payment required.
