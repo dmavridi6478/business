@@ -1,0 +1,100 @@
+<title>Batch 120 Intake Report</title>
+<style>
+  /* Layout: single-column formal report, 880px measure; tables scroll inside their own wrappers.
+     Palette: ink-blue neutrals, one deep teal accent, semantic green/amber/red for status only.
+     Type: Aptos (the owner's house font) with system fallbacks; title 32pt, headings 14pt, body 11pt. */
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2330; --muted: #5a6577; --line: #d9dee6;
+    --accent: #0f5d6b; --accent-soft: #e2f0f2;
+    --ok: #17703a; --ok-bg: #e3f3e8; --warn: #8a5a00; --warn-bg: #fbefd3; --bad: #a11d2a; --bad-bg: #fbe3e5;
+    --code-bg: #eef1f5;
+    --font: Aptos, "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    --mono: ui-monospace, "SF Mono", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #11161e; --surface: #181f2a; --fg: #e6eaf0; --muted: #9aa5b6; --line: #2c3646;
+      --accent: #6cc3d1; --accent-soft: #17323a;
+      --ok: #6fd18f; --ok-bg: #173824; --warn: #f0c261; --warn-bg: #3a2e12; --bad: #ff8d98; --bad-bg: #3d1a1f;
+      --code-bg: #0e131a; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #11161e; --surface: #181f2a; --fg: #e6eaf0; --muted: #9aa5b6; --line: #2c3646;
+    --accent: #6cc3d1; --accent-soft: #17323a;
+    --ok: #6fd18f; --ok-bg: #173824; --warn: #f0c261; --warn-bg: #3a2e12; --bad: #ff8d98; --bad-bg: #3d1a1f;
+    --code-bg: #0e131a; color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 11pt; line-height: 1.55; padding-inline: 16px; padding-block: 28px 64px; }
+  main { max-width: 880px; margin-inline: auto; display: flex; flex-direction: column; gap: 28px; }
+  header { display: flex; flex-direction: column; gap: 8px; border-bottom: 2px solid var(--accent); padding-bottom: 18px; }
+  .eyebrow { font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 32pt; line-height: 1.1; margin: 0; font-weight: 700; text-wrap: balance; }
+  h2 { font-size: 14pt; margin: 0 0 10px; font-weight: 700; color: var(--accent); text-wrap: balance; }
+  p { margin: 0 0 10px; max-width: 75ch; }
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px 22px; min-width: 0; }
+  .lede { font-size: 11pt; color: var(--muted); max-width: 70ch; margin: 0; }
+  .truth { border-left: 4px solid var(--bad); background: var(--bad-bg); padding: 12px 16px; border-radius: 0 6px 6px 0; }
+  .truth p:last-child { margin-bottom: 0; }
+  .tw { overflow-x: auto; margin-block: 8px 4px; border: 1px solid var(--line); border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 10pt; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--fg); font-weight: 700; font-size: 9.5pt; }
+  tr:last-child td { border-bottom: 0; }
+  td.l, th.l { text-align: center; } /* house rule: table content aligned top and centre */
+  .st { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 9pt; font-weight: 700; white-space: nowrap; }
+  .st.ok { background: var(--ok-bg); color: var(--ok); } .st.warn { background: var(--warn-bg); color: var(--warn); } .st.bad { background: var(--bad-bg); color: var(--bad); }
+  .sw { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-block: 8px; }
+  .sw div { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; font-size: 9pt; text-align: center; }
+  .sw i { display: block; height: 44px; }
+  .sw span { display: block; padding: 4px 6px; font-family: var(--mono); }
+  .prompt { position: relative; margin-block: 10px; }
+  .prompt pre { margin: 0; white-space: pre-wrap; background: var(--code-bg); border: 1px solid var(--line); border-radius: 4px; padding: 12px 84px 12px 12px; font-family: var(--mono); font-size: 9.5pt; line-height: 1.5; }
+  .prompt b { display: block; font-family: var(--font); font-size: 10pt; margin-bottom: 4px; }
+  .prompt button { position: absolute; top: 30px; right: 8px; font: inherit; font-size: 9pt; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); cursor: pointer; }
+  .prompt button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  ul { margin: 0 0 10px; padding-left: 20px; } li { margin-bottom: 4px; max-width: 75ch; }
+  code { font-family: var(--mono); font-size: 9.5pt; background: var(--code-bg); padding: 1px 4px; border-radius: 3px; }
+  footer { color: var(--muted); font-size: 9.5pt; }
+</style><main>
+<header><span class="eyebrow">Intake report · one zip of 15 images · 1 December 2026</span>
+<h1>Batch 120 Intake Report</h1>
+<p class="lede">Two sources: a ten-slide @promptifex carousel with six website design prompts for Claude, and a five-slide @githubnow briefing of three trending repos. All 15 images were read; the six prompts are copied word for word.</p></header>
+
+<section><h2>1. The uncomfortable part</h2><div class="truth">
+<p><b>These prompts are generic, and the carousel sells them as secret.</b> Each is a reasonable brief with bracketed blanks. Output quality depends on the facts you put in. The "why it's elite" lines are marketing.</p>
+<p><b>magpie's headline feature may breach your AI providers' terms.</b> Pooling several paid plans so the next account takes over when a quota runs out can conflict with account-sharing and rate-limit rules. It also sits between your agents and your keys.</p>
+<p><b>Prompt 6 copies existing designs.</b> Use it on designs you own or are licensed to reproduce.</p></div></section>
+
+<section><h2>2. What I built</h2><ul>
+<li>Skill <code>promptifex-website-design-prompts-claude-part-3</code>: all six prompts verbatim with placeholders and honest usage notes.</li>
+<li>Command <code>/website-design-prompt</code>: pick prompt 1 to 6 and supply details; it asks for missing inputs first.</li>
+<li>Skill <code>githubnow-3-repos-1-dec-2026</code>: hyperframes, magpie, CLI-Anything with licences from repo files.</li></ul>
+<p>No template or theme was created. The carousel's prompts are text, and the design commands already in the library cover templates.</p></section>
+
+<section><h2>3. Repo ledger (licence read from the repo file)</h2>
+<div class="tw"><table><thead><tr><th>Repo</th><th>Slide stars</th><th>Licence</th><th>Status here</th><th>Note</th></tr></thead><tbody><tr><td>heygen-com/hyperframes</td><td>+20,878 this month</td><td>Apache-2.0</td><td><span class="st ok">already here</span></td><td>HTML to MP4 for agents</td></tr><tr><td>yetone/magpie</td><td>+20,728 this month</td><td>MIT</td><td><span class="st warn">new</span></td><td>Pools plans and keys; terms-of-service and key-handling risk</td></tr><tr><td>HKUDS/CLI-Anything</td><td>+384 today</td><td>Apache-2.0</td><td><span class="st ok">already here</span></td><td>Wraps software as agent CLIs; community harnesses are third-party code</td></tr></tbody></table></div></section>
+
+<section><h2>4. The six prompts (copy)</h2>
+<div class="prompt"><b>1 Creative Director</b><pre>I&#x27;m developing a website for [BRAND / INDUSTRY]. Help me establish a distinctive creative direction before I start designing. Develop 3 completely different visual concepts, each with a clear design philosophy, layout approach, typography direction, color palette, imagery style, interaction ideas, and overall mood. Explain what makes each concept unique and which one would create the strongest brand impression. Avoid generic SaaS layouts and predictable website trends.</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>2 Landing Page Conversion Architect</b><pre>Analyze this business and its target audience: [INSERT DETAILS]. Build a high-converting landing page structure from the first screen to the final CTA. For every section, provide its purpose, headline, supporting copy, recommended visual composition, and ideal placement. Identify potential objections, trust signals, and conversion opportunities. Make the experience persuasive without feeling overly sales-driven or cluttered.</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>3 UX Stress Test</b><pre>Review this website [INSERT URL OR SCREENSHOTS] as a critical UX evaluator. Identify friction points across navigation, information hierarchy, readability, accessibility, responsiveness, and user journeys. Rank the 10 most important issues by severity and explain how each affects the visitor. For every issue, propose a practical design improvement and describe how the improved experience should work. Be specific and challenge design decisions rather than giving generic feedback.</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>4 Design System Architect</b><pre>Create a complete website design system for [BRAND / PROJECT]. Establish a cohesive set of design tokens covering colors, typography, spacing, grid structure, border radii, shadows, and responsive breakpoints. Define reusable components including buttons, navigation, cards, forms, badges, and content sections. Include component variations, interaction states, and clear usage rules. Make the system scalable, consistent, and practical to implement in Figma or a frontend framework.</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>5 Animation Strategist</b><pre>Develop a premium motion and interaction strategy for this website: [INSERT PROJECT DETAILS]. Recommend 8 purposeful animations or interactions that improve the experience without slowing it down. For each, describe the trigger, movement, duration, easing, visual behavior, and intended user impact. Include ideas for scroll reveals, hover states, page transitions, micro-interactions, and navigation. Prioritize subtle, sophisticated motion over unnecessary effects.</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>6 Design-to-Code Translator</b><pre>Analyze the attached website design or screenshot and translate it into a detailed frontend implementation blueprint. Break down the page into its layout structure, sections, containers, spacing, typography, colors, image placement, components, and responsive behavior. Explain how to recreate each element using clean, reusable HTML, CSS, and modern frontend techniques. Identify important visual details that are easy to overlook, and provide an implementation checklist to help achieve a close visual match.</pre><button type="button">Copy</button></div></section>
+
+<section><h2>5. Source problems</h2>
+<div class="tw"><table><thead><tr><th>Problem</th><th>Where</th><th>Effect</th></tr></thead><tbody><tr><td>Engagement funnel</td><td><span class="st warn">promptifex slide 10</span></td><td>Asks you to DM or comment for prompts already shown; not actioned</td></tr><tr><td>Marketing claims</td><td><span class="st warn">"why it's elite"</span></td><td>No evidence that these outperform ordinary briefs</td></tr><tr><td>Terms-of-service risk</td><td><span class="st bad">magpie</span></td><td>Plan pooling and quota fallback may breach provider terms</td></tr><tr><td>Unread installer</td><td><span class="st warn">magpie curl | sh</span></td><td>Script not downloaded or read here</td></tr><tr><td>Star counts unchecked</td><td><span class="st warn">all three</span></td><td>GitHub API not reachable for these repos from this session</td></tr></tbody></table></div></section>
+
+<section><h2>6. Not done</h2><ul>
+<li>Nothing installed, run, starred or commented; no DM sent for "Claude Web Prompts 3".</li>
+<li>Agent Archive: no answer yet. Its server still returns "Payment required" (402).</li></ul></section>
+<footer>Licences read from raw repo files on 2026-12-01. Stars are the slides'.</footer></main>
+<script>
+document.querySelectorAll('.prompt button').forEach(function(b){{b.addEventListener('click',function(){{
+ var t=b.parentNode.querySelector('pre');var s=t.textContent;
+ function sel(){{var r=document.createRange();r.selectNodeContents(t);var g=getSelection();g.removeAllRanges();g.addRange(r);}}
+ if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(s).then(function(){{b.textContent='Copied';setTimeout(function(){{b.textContent='Copy'}},1500)}},sel)}}else{{sel()}}
+}})}});
+</script>
