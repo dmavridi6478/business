@@ -6209,3 +6209,17 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 **Source problems:** the prompts are generic briefs sold as secret ("why it's elite" is marketing); magpie's plan pooling and quota fallback may breach AI providers' terms and it handles your keys; prompt 6 recreates existing designs; star counts could not be re-checked.
 
 **Not done:** nothing installed, run, starred or commented; no DM sent for "Claude Web Prompts 3"; no template or theme; the Agent Archive account question is still open and its server still returns 402 Payment required.
+
+## Batch 121 — one zip of 28 images (4 December 2026)
+
+**Report:** Batch 121 Intake Report (`Artifacts/business/batch-125-intake-report.html`; the published link is in the pull request).
+
+**Sources:** @your.aimentor "10 GitHub repos scaling up in power" (11 slides) and @handlytech "15 free AI tools" (17 slides).
+
+**Added:** skills `your-aimentor-10-github-repos-scaling-up-in-power` and `handlytech-15-free-ai-tools-with-real-limits`. Licences for 11 repos were read from the repos' own files.
+
+**Already existed, not duplicated:** Superpowers, Humanizer, Hyperframes, Diagram Design, Ollama, Paperclip, OpenMontage, yt-dlp and Chatterbox appear in earlier skills; Handy and the cautions are new.
+
+**Source problems:** the Paperclip slide repeats the Superpowers description and a look-alike repo exists; the handlytech "free" claim is contradicted by its own slides (limits, upsells, sign-ups); voice, face and website-copying tools carry consent and copyright risk; star counts drift between carousels.
+
+**Not done:** nothing installed, downloaded, signed up for or tested; no follows; no command, template or theme.
