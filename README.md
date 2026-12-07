@@ -6259,3 +6259,7 @@ Input: 3 zips (130 files, 103 unique images; no duplicates of earlier batches): 
 ## Batch 138 (29 November 2026)
 
 Input: five pasted graphics: LinkedIn profile mistakes, GTM Dashboard 23 metrics, LinkedIn Client Acquisition Playbook (88 skills), Europe's GTM startup map, Ryze agentic marketing one-pager. Added skills `linkedin-profile-mistakes-8`, `gtm-dashboard-23-metrics`, `linkedin-client-playbook-88`, `europe-gtm-startup-map`, `agentic-marketing-one-page`. Vendor claims unverified; no templates or themes.
+
+## Batch 139 (7 December 2026)
+
+Input: zip of 9 new card images (@betterpromptsai "7 prompts that feel illegal to know"; intro and plug slides included). Added skill `better-prompts-7` with safer rewrites and a tax and mental-health caution. No repo or web pages opened; no templates or themes.
