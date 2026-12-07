@@ -6223,3 +6223,17 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 **Source problems:** the Paperclip slide repeats the Superpowers description and a look-alike repo exists; the handlytech "free" claim is contradicted by its own slides (limits, upsells, sign-ups); voice, face and website-copying tools carry consent and copyright risk; star counts drift between carousels.
 
 **Not done:** nothing installed, downloaded, signed up for or tested; no follows; no command, template or theme.
+
+## Batch 122 — one zip of 10 images (7 December 2026)
+
+**Report:** Batch 122 Intake Report (`Artifacts/business/batch-126-intake-report.html`; the published link is in the pull request).
+
+**Source:** @your.aimentor "9 GitHub repos that make Claude 10x more powerful" (10 images).
+
+**Added:** skill `your-aimentor-9-repos-make-claude-10x-more-powerful`. Licences for all nine repos were read from the repos' own files (eight MIT, Impeccable Apache-2.0).
+
+**Already existed, not duplicated:** all nine repos appear in earlier skills (Agent Reach, Impeccable, REA, last30days, Humanizer, Hallmark, Taste Skill, Superpowers, Handy).
+
+**Source problems:** "10x" is unmeasured; star counts drift between carousels; Agent Reach's "zero API fees" is partial and some channels need logins or cookies; REA is reverse engineering with legal exposure; the 489k count was not re-checked.
+
+**Not done:** nothing installed, downloaded or run; no follows; no command, template or theme.
