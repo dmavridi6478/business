@@ -6223,3 +6223,13 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 **Source problems:** unslop slide install line is incomplete; Pingora is a library; Cap, Activepieces and Realtime Colors have non-standard licences; ntfy public topics act as passwords.
 
 **Not done:** nothing cloned or run; no workflow or agent (none warranted); `.mcp.json` unchanged.
+
+## Batch 130 — @forkskills video (5 Claude skills) plus 8 productivity-app slides (files numbered 130; 8 December 2026)
+
+**Added:** skill `claude-skills-five-and-productivity-six-dec2026` (register only; licences read for 5 repos). No template, theme, command or report.
+
+**Already existed:** Graphify, Matt Pocock's skills, Impeccable, anatomy, Notion, Obsidian, ClickUp.
+
+**Source problems:** RTK hooks into the shell and its README installer points at a different branch than the default; the "60-90%" saving is the author's claim; star totals disagree on the video; app prices are from slides.
+
+**Not done:** video audio not transcribed; anatomy and Noura sources unverified; nothing cloned or run; `.mcp.json` unchanged.
