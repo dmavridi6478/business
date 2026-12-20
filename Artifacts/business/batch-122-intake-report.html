@@ -1,0 +1,102 @@
+<title>Batch 118 Intake Report</title>
+<style>
+  /* Layout: single-column formal report, 880px measure; tables scroll inside their own wrappers.
+     Palette: ink-blue neutrals, one deep teal accent, semantic green/amber/red for status only.
+     Type: Aptos (the owner's house font) with system fallbacks; title 32pt, headings 14pt, body 11pt. */
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2330; --muted: #5a6577; --line: #d9dee6;
+    --accent: #0f5d6b; --accent-soft: #e2f0f2;
+    --ok: #17703a; --ok-bg: #e3f3e8; --warn: #8a5a00; --warn-bg: #fbefd3; --bad: #a11d2a; --bad-bg: #fbe3e5;
+    --code-bg: #eef1f5;
+    --font: Aptos, "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    --mono: ui-monospace, "SF Mono", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #11161e; --surface: #181f2a; --fg: #e6eaf0; --muted: #9aa5b6; --line: #2c3646;
+      --accent: #6cc3d1; --accent-soft: #17323a;
+      --ok: #6fd18f; --ok-bg: #173824; --warn: #f0c261; --warn-bg: #3a2e12; --bad: #ff8d98; --bad-bg: #3d1a1f;
+      --code-bg: #0e131a; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #11161e; --surface: #181f2a; --fg: #e6eaf0; --muted: #9aa5b6; --line: #2c3646;
+    --accent: #6cc3d1; --accent-soft: #17323a;
+    --ok: #6fd18f; --ok-bg: #173824; --warn: #f0c261; --warn-bg: #3a2e12; --bad: #ff8d98; --bad-bg: #3d1a1f;
+    --code-bg: #0e131a; color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 11pt; line-height: 1.55; padding-inline: 16px; padding-block: 28px 64px; }
+  main { max-width: 880px; margin-inline: auto; display: flex; flex-direction: column; gap: 28px; }
+  header { display: flex; flex-direction: column; gap: 8px; border-bottom: 2px solid var(--accent); padding-bottom: 18px; }
+  .eyebrow { font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 32pt; line-height: 1.1; margin: 0; font-weight: 700; text-wrap: balance; }
+  h2 { font-size: 14pt; margin: 0 0 10px; font-weight: 700; color: var(--accent); text-wrap: balance; }
+  p { margin: 0 0 10px; max-width: 75ch; }
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px 22px; min-width: 0; }
+  .lede { font-size: 11pt; color: var(--muted); max-width: 70ch; margin: 0; }
+  .truth { border-left: 4px solid var(--bad); background: var(--bad-bg); padding: 12px 16px; border-radius: 0 6px 6px 0; }
+  .truth p:last-child { margin-bottom: 0; }
+  .tw { overflow-x: auto; margin-block: 8px 4px; border: 1px solid var(--line); border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 10pt; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--fg); font-weight: 700; font-size: 9.5pt; }
+  tr:last-child td { border-bottom: 0; }
+  td.l, th.l { text-align: center; } /* house rule: table content aligned top and centre */
+  .st { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 9pt; font-weight: 700; white-space: nowrap; }
+  .st.ok { background: var(--ok-bg); color: var(--ok); } .st.warn { background: var(--warn-bg); color: var(--warn); } .st.bad { background: var(--bad-bg); color: var(--bad); }
+  .sw { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-block: 8px; }
+  .sw div { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; font-size: 9pt; text-align: center; }
+  .sw i { display: block; height: 44px; }
+  .sw span { display: block; padding: 4px 6px; font-family: var(--mono); }
+  .prompt { position: relative; margin-block: 10px; }
+  .prompt pre { margin: 0; white-space: pre-wrap; background: var(--code-bg); border: 1px solid var(--line); border-radius: 4px; padding: 12px 84px 12px 12px; font-family: var(--mono); font-size: 9.5pt; line-height: 1.5; }
+  .prompt b { display: block; font-family: var(--font); font-size: 10pt; margin-bottom: 4px; }
+  .prompt button { position: absolute; top: 30px; right: 8px; font: inherit; font-size: 9pt; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); cursor: pointer; }
+  .prompt button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  ul { margin: 0 0 10px; padding-left: 20px; } li { margin-bottom: 4px; max-width: 75ch; }
+  code { font-family: var(--mono); font-size: 9.5pt; background: var(--code-bg); padding: 1px 4px; border-radius: 3px; }
+  footer { color: var(--muted); font-size: 9.5pt; }
+</style><main>
+<header><span class="eyebrow">Intake report · one zip of 31 images · 29 November 2026</span>
+<h1>Batch 118 Intake Report</h1>
+<p class="lede">The zip held four TikTok carousels about GitHub repos (@hiitzroman, @your.aimentor, @code_debug, @oxana__ray). 31 images were read; I verified 28 repo licences from the repos' own LICENSE files and wrote four skills.</p></header>
+
+<section><h2>1. The uncomfortable part</h2><div class="truth">
+<p><b>Most of these are attention lists, not recommendations.</b> The same repo is shown at 70.6K stars in one carousel and 76,232 in another from the same week, and one repo claims 470K stars. Treat every count as the author's number.</p>
+<p><b>One printed licence is wrong.</b> The slide says crossdesk is GPL-3.0; its LICENSE file is LGPL-3.0.</p>
+<p><b>Two items are safety risks.</b> The "GTA 6 PC" repo is not playable (about 1 frame per second) and fake downloads carry malware. nod works inside your real Gmail, Slack and Notion.</p></div></section>
+
+<section><h2>2. What I built</h2>
+<ul><li><code>hiitzroman-7-repos-blowing-up-part-3</code>: seven repos with licences and install lines.</li>
+<li><code>your-aimentor-5-repos-autoclip-last30days-crossdesk-nod-victory</code>: five repos, the verdict list and warnings.</li>
+<li><code>code-debug-7-repos-master-ai-engineering</code>: seven learning repos, with a suggested order.</li>
+<li><code>oxana-ray-10-claude-github-repos-rea-ponytail-scrapling</code>: ten repos checked against existing skills.</li></ul>
+<p>No command, template or theme was created. Nothing in the images called for one.</p></section>
+
+<section><h2>3. Repo ledger (licence read from the repo file)</h2>
+<div class="tw"><table><thead><tr><th>Repo</th><th>Slide stars</th><th>Licence</th><th>Status here</th><th>Note</th></tr></thead><tbody><tr><td>garrytan/gstack</td><td>142k</td><td>MIT</td><td><span class="st ok">exists</span></td><td>Skill <code>gstack</code> already installed here</td></tr><tr><td>stablyai/orca</td><td>139k</td><td>MIT</td><td><span class="st warn">new detail</span></td><td><code>brew install --cask stablyai/orca/orca</code>; spends your Claude or Codex subscription</td></tr><tr><td>tt-a1i/archify</td><td>100k</td><td>Apache-2.0</td><td><span class="st warn">new detail</span></td><td><code>npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --global --copy --yes</code></td></tr><tr><td>cloudflare/security-audit-skill</td><td>78.5k</td><td>MIT</td><td><span class="st ok">in earlier skill</span></td><td><code>npx skills add https://github.com/cloudflare/security-audit-skill</code></td></tr><tr><td>MemPalace/mempalace</td><td>60.7k</td><td>MIT</td><td><span class="st warn">new</span></td><td><code>uv tool install mempalace</code>; install only from GitHub or PyPI</td></tr><tr><td>alibaba/open-code-review</td><td>56.5k</td><td>Apache-2.0</td><td><span class="st ok">in earlier skill</span></td><td><code>npm install -g @alibaba-group/open-code-review</code>, then <code>ocr review --from main</code></td></tr><tr><td>webadderallorg/Recordly</td><td>37.5k</td><td>AGPL-3.0</td><td><span class="st warn">new</span></td><td>Release builds; AGPL, read before building a service on it</td></tr><tr><td>zhouxiaoka/autoclip</td><td>17.5k</td><td>MIT</td><td><span class="st ok">in earlier skill</span></td><td>Desktop app or <code>claude mcp add autoclip -- uvx autoclip-mcp</code></td></tr><tr><td>Marvisak/VIctory</td><td>13.7k</td><td>GPL-3.0</td><td><span class="st warn">new</span></td><td>Not playable; about 1 fps; fake downloads carry malware</td></tr><tr><td>mvanhorn/last30days-skill</td><td>76.2k</td><td>MIT</td><td><span class="st ok">in earlier skill</span></td><td><code>/plugin marketplace add mvanhorn/last30days-skill</code></td></tr><tr><td>n8n-io/nod</td><td>4.2k</td><td>Apache-2.0</td><td><span class="st warn">new</span></td><td>Mac or Windows 11 installer; use a burner Gmail, Slack, Notion first</td></tr><tr><td>kunkundi/crossdesk</td><td>8.8k</td><td>LGPL-3.0 <span class="st bad">slide says GPL-3.0</span></td><td><span class="st warn">new</span></td><td><code>npm install -g @chunkdash/crossdesk-cli@latest</code>; default relay is the maintainer's</td></tr><tr><td>morluto/rea</td><td>470k</td><td>MIT</td><td><span class="st warn">new</span></td><td><code>npx rea-agents setup</code> changes agent config; verify count first</td></tr><tr><td>d4vinci/Scrapling</td><td>104k</td><td>BSD-3-Clause</td><td><span class="st warn">new</span></td><td><code>pip install scrapling</code>; mind terms of service and data-protection law</td></tr><tr><td>xhlol/system-prompts-and-models-of-ai-tools</td><td>135k</td><td>GPL-3.0 on slide; no LICENSE file found</td><td><span class="st warn">new</span></td><td>Third-party collected vendor prompts; study only</td></tr><tr><td>Shubhamsaboo/awesome-llm-apps</td><td>n/a</td><td>Apache-2.0</td><td><span class="st warn">new</span></td><td>Working LLM app examples</td></tr><tr><td>microsoft/ai-agents-for-beginners</td><td>n/a</td><td>MIT</td><td><span class="st ok">exists</span></td><td>Skill <code>ai-agents-for-beginners</code></td></tr><tr><td>panaversity/learn-agentic-ai</td><td>n/a</td><td>MIT</td><td><span class="st warn">new</span></td><td>DACA pattern: Dapr, Kubernetes, Ray</td></tr><tr><td>Avik-Jain/100-Days-Of-ML-Code</td><td>n/a</td><td>MIT</td><td><span class="st warn">new</span></td><td>ML basics notebooks</td></tr></tbody></table></div>
+<p>Ponytail, Hallmark, Humanizer, Superpowers, Impeccable, UI UX Pro Max and Diagram Design (from the oxana_ray list) were already in the library; their licences were checked: MIT except Impeccable (Apache-2.0).</p></section>
+
+<section><h2>4. Source problems</h2>
+<div class="tw"><table><thead><tr><th>Problem</th><th>Where</th><th>Effect</th></tr></thead><tbody><tr><td>Printed licence wrong</td><td><span class="st bad">crossdesk</span></td><td>Slide says GPL-3.0, file says LGPL-3.0</td></tr><tr><td>Counts disagree</td><td><span class="st warn">last30days</span></td><td>70.6K vs 76,232 in the same week</td></tr><tr><td>Implausible count</td><td><span class="st warn">REA 470K</span></td><td>Unverified; GitHub API was not reachable for these repos from this session</td></tr><tr><td>Wrong repo path</td><td><span class="st warn">ui-pro-max-skill</span></td><td>Resolving path is ui-ux-pro-max-skill</td></tr><tr><td>Mislabelled slide</td><td><span class="st warn">code_debug 6/</span></td><td>Titled Gen AI for Beginners, shows AI for Beginners</td></tr><tr><td>No LICENSE file</td><td><span class="st warn">system-prompts repo</span></td><td>Slide sidebar says GPL-3.0; vendor prompt text is not covered by it</td></tr><tr><td>Owner not legible</td><td><span class="st warn">Awesome AI list</span></td><td>Repo path not readable on the slide</td></tr></tbody></table></div></section>
+
+<section><h2>5. Prompts to copy</h2>
+<div class="prompt"><b>Archify demo prompt (slide 3)</b><pre>Diagram a web request: API → Redis → on a miss, PostgreSQL.</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>Orca demo prompt (slide 2)</b><pre>@orca the export button 500s on empty carts — fix it</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>last30days (after installing the plugin)</b><pre>/last30days &lt;your topic&gt;</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>mempalace search (after init and mine)</b><pre>mempalace search &quot;why did we switch to GraphQL&quot;</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>open-code-review</b><pre>ocr review --from main</pre><button type="button">Copy</button></div></section>
+
+<section><h2>6. Not done</h2><ul>
+<li>Nothing installed, cloned, built or connected; no browser cookies or accounts linked.</li>
+<li>No stars, follows, comments ("Follow for more") or downloads.</li>
+<li>Agent Archive is still waiting for your answer: its server now returns "Payment required" (402), so account creation is blocked until that is fixed.</li></ul></section>
+<footer>Licences read from raw LICENSE files on 2026-11-29. Counts are from the slides.</footer></main>
+<script>
+document.querySelectorAll('.prompt button').forEach(function(b){b.addEventListener('click',function(){
+ var t=b.parentNode.querySelector('pre');var s=t.textContent;
+ function sel(){var r=document.createRange();r.selectNodeContents(t);var g=getSelection();g.removeAllRanges();g.addRange(r);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},sel)}else{sel()}
+})});
+</script>

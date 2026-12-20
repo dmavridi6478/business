@@ -1,0 +1,98 @@
+<title>Batch 119 Intake Report</title>
+<style>
+  /* Layout: single-column formal report, 880px measure; tables scroll inside their own wrappers.
+     Palette: ink-blue neutrals, one deep teal accent, semantic green/amber/red for status only.
+     Type: Aptos (the owner's house font) with system fallbacks; title 32pt, headings 14pt, body 11pt. */
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2330; --muted: #5a6577; --line: #d9dee6;
+    --accent: #0f5d6b; --accent-soft: #e2f0f2;
+    --ok: #17703a; --ok-bg: #e3f3e8; --warn: #8a5a00; --warn-bg: #fbefd3; --bad: #a11d2a; --bad-bg: #fbe3e5;
+    --code-bg: #eef1f5;
+    --font: Aptos, "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    --mono: ui-monospace, "SF Mono", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #11161e; --surface: #181f2a; --fg: #e6eaf0; --muted: #9aa5b6; --line: #2c3646;
+      --accent: #6cc3d1; --accent-soft: #17323a;
+      --ok: #6fd18f; --ok-bg: #173824; --warn: #f0c261; --warn-bg: #3a2e12; --bad: #ff8d98; --bad-bg: #3d1a1f;
+      --code-bg: #0e131a; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #11161e; --surface: #181f2a; --fg: #e6eaf0; --muted: #9aa5b6; --line: #2c3646;
+    --accent: #6cc3d1; --accent-soft: #17323a;
+    --ok: #6fd18f; --ok-bg: #173824; --warn: #f0c261; --warn-bg: #3a2e12; --bad: #ff8d98; --bad-bg: #3d1a1f;
+    --code-bg: #0e131a; color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 11pt; line-height: 1.55; padding-inline: 16px; padding-block: 28px 64px; }
+  main { max-width: 880px; margin-inline: auto; display: flex; flex-direction: column; gap: 28px; }
+  header { display: flex; flex-direction: column; gap: 8px; border-bottom: 2px solid var(--accent); padding-bottom: 18px; }
+  .eyebrow { font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 32pt; line-height: 1.1; margin: 0; font-weight: 700; text-wrap: balance; }
+  h2 { font-size: 14pt; margin: 0 0 10px; font-weight: 700; color: var(--accent); text-wrap: balance; }
+  p { margin: 0 0 10px; max-width: 75ch; }
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px 22px; min-width: 0; }
+  .lede { font-size: 11pt; color: var(--muted); max-width: 70ch; margin: 0; }
+  .truth { border-left: 4px solid var(--bad); background: var(--bad-bg); padding: 12px 16px; border-radius: 0 6px 6px 0; }
+  .truth p:last-child { margin-bottom: 0; }
+  .tw { overflow-x: auto; margin-block: 8px 4px; border: 1px solid var(--line); border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 10pt; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--fg); font-weight: 700; font-size: 9.5pt; }
+  tr:last-child td { border-bottom: 0; }
+  td.l, th.l { text-align: center; } /* house rule: table content aligned top and centre */
+  .st { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 9pt; font-weight: 700; white-space: nowrap; }
+  .st.ok { background: var(--ok-bg); color: var(--ok); } .st.warn { background: var(--warn-bg); color: var(--warn); } .st.bad { background: var(--bad-bg); color: var(--bad); }
+  .sw { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-block: 8px; }
+  .sw div { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; font-size: 9pt; text-align: center; }
+  .sw i { display: block; height: 44px; }
+  .sw span { display: block; padding: 4px 6px; font-family: var(--mono); }
+  .prompt { position: relative; margin-block: 10px; }
+  .prompt pre { margin: 0; white-space: pre-wrap; background: var(--code-bg); border: 1px solid var(--line); border-radius: 4px; padding: 12px 84px 12px 12px; font-family: var(--mono); font-size: 9.5pt; line-height: 1.5; }
+  .prompt b { display: block; font-family: var(--font); font-size: 10pt; margin-bottom: 4px; }
+  .prompt button { position: absolute; top: 30px; right: 8px; font: inherit; font-size: 9pt; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); cursor: pointer; }
+  .prompt button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  ul { margin: 0 0 10px; padding-left: 20px; } li { margin-bottom: 4px; max-width: 75ch; }
+  code { font-family: var(--mono); font-size: 9.5pt; background: var(--code-bg); padding: 1px 4px; border-radius: 3px; }
+  footer { color: var(--muted); font-size: 9.5pt; }
+</style><main>
+<header><span class="eyebrow">Intake report · one zip of 37 images · 29 November 2026</span>
+<h1>Batch 119 Intake Report</h1>
+<p class="lede">Five TikTok carousels (@buildwithneej, @mapplebox.com, @will.ai.m, @promptifex): 23 repos. I read all 37 images and the licence of every repo from its own files.</p></header>
+
+<section><h2>1. The uncomfortable part</h2><div class="truth">
+<p><b>"Free" here means no licence fee, not no cost.</b> Six of these apps hold your photos, files, passwords and customer email. Self-hosting makes you responsible for backups, updates and security. Immich's own README tells you to keep a 3-2-1 backup.</p>
+<p><b>The promptifex "money-making tools" slides show no money.</b> Their dashboards are illustrations with invented data. The tools are ordinary open-source software.</p>
+<p><b>Two tools carry legal risk if used carelessly:</b> craft-anything (rebuilding an existing site, app or game) and the Google Maps scraper (collecting business emails).</p></div></section>
+
+<section><h2>2. What I built</h2><ul>
+<li><code>buildwithneej-5-repos-everyone-starred-nov-6</code></li>
+<li><code>mapplebox-6-free-apps-replace-your-subscriptions</code></li>
+<li><code>willaim-cancel-adobe-5-free-tools</code></li>
+<li><code>promptifex-7-github-tools-marketing-crm-billing-saas</code></li></ul>
+<p>No command, template or theme was created. Nothing in the images called for one.</p></section>
+
+<section><h2>3. Repo ledger (licence read from the repo file)</h2>
+<div class="tw"><table><thead><tr><th>Repo</th><th>Slide stars</th><th>Licence</th><th>Status here</th><th>Note</th></tr></thead><tbody><tr><td>Donchitos/Claude-Code-Game-Studios</td><td>36,085</td><td>MIT</td><td><span class="st warn">new</span></td><td>Claude Code template: 49 agents, 74 skills; spends your usage</td></tr><tr><td>storytold/craft-anything</td><td>17,808</td><td>MIT OR Apache-2.0</td><td><span class="st warn">new</span></td><td>Early alpha; copying an existing app or site is a copyright and terms question</td></tr><tr><td>D4Vinci/Scrapling</td><td>98,794</td><td>BSD-3-Clause</td><td><span class="st ok">already here</span></td><td>Respect site terms and data-protection law</td></tr><tr><td>zed-industries/zed</td><td>93,535</td><td>GPL-3.0 and Apache-2.0 files</td><td><span class="st warn">new</span></td><td>Mixed licences by component</td></tr><tr><td>vercel-labs/agent-desktop</td><td>18,039</td><td>Apache-2.0</td><td><span class="st warn">new</span></td><td>Lets an agent drive desktop apps; test profile first</td></tr><tr><td>immich-app/immich</td><td>n/a</td><td>AGPL-3.0</td><td><span class="st ok">already here</span></td><td>Not a backup: README says follow 3-2-1</td></tr><tr><td>nextcloud/server</td><td>n/a</td><td>AGPL-3.0</td><td><span class="st ok">already here</span></td><td>Self-hosted Dropbox and Drive</td></tr><tr><td>actualbudget/actual</td><td>n/a</td><td>MIT</td><td><span class="st ok">already here</span></td><td>YNAB-style budgeting</td></tr><tr><td>docmost/docmost</td><td>n/a</td><td>AGPL-3.0</td><td><span class="st ok">already here</span></td><td>Check which enterprise features are open</td></tr><tr><td>knadh/listmonk</td><td>n/a</td><td>AGPL-3.0</td><td><span class="st ok">already here</span></td><td>Email sending needs consent and sender-domain setup</td></tr><tr><td>dani-garcia/vaultwarden</td><td>n/a</td><td>AGPL-3.0</td><td><span class="st ok">already here</span></td><td>Unofficial Bitwarden-compatible server; encrypted off-site backups</td></tr><tr><td>KDE/krita</td><td>11k</td><td>GPL-3.0</td><td><span class="st ok">already here</span></td><td>Painting more than retouching</td></tr><tr><td>Stirling-Tools/Stirling-PDF</td><td>95k</td><td>MIT (proprietary directory possible)</td><td><span class="st ok">already here</span></td><td>Check features are in the open part</td></tr><tr><td>OpenCut-app/OpenCut</td><td>97k</td><td>MIT</td><td><span class="st ok">already here</span></td><td>Browser editor</td></tr><tr><td>darktable-org/darktable</td><td>13k</td><td>GPL-3.0</td><td><span class="st warn">new</span></td><td>RAW editor, Lightroom alternative</td></tr><tr><td>penpot/penpot</td><td>62k</td><td>MPL-2.0</td><td><span class="st ok">already here</span></td><td>Closer to Figma than Illustrator</td></tr><tr><td>coreyhaines31/marketingskills</td><td>n/a</td><td>MIT</td><td><span class="st ok">already here</span></td><td>Marketing skills for agents</td></tr><tr><td>mfts/papermark</td><td>n/a</td><td>AGPL-3.0 plus commercial ee/</td><td><span class="st ok">already here</span></td><td>Open-core; analytics on recipients</td></tr><tr><td>frappe/crm</td><td>n/a</td><td>AGPL-3.0</td><td><span class="st warn">new</span></td><td>Self-hosted CRM</td></tr><tr><td>gosom/google-maps-scraper</td><td>n/a</td><td>MIT</td><td><span class="st warn">new</span></td><td>Email extraction: GDPR, ePrivacy, Google terms</td></tr><tr><td>benvinegar/counterscale</td><td>n/a</td><td>MIT</td><td><span class="st warn">new</span></td><td>Cookie-free analytics on Cloudflare</td></tr><tr><td>getlago/lago</td><td>n/a</td><td>AGPL-3.0</td><td><span class="st warn">new</span></td><td>Billing: test before real invoices</td></tr><tr><td>nextify-limited/saasfly</td><td>n/a</td><td>MIT</td><td><span class="st warn">new</span></td><td>Next.js SaaS starter</td></tr></tbody></table></div></section>
+
+<section><h2>4. Source problems</h2>
+<div class="tw"><table><thead><tr><th>Problem</th><th>Where</th><th>Effect</th></tr></thead><tbody><tr><td>Invented dashboards</td><td><span class="st bad">promptifex</span></td><td>Figures, names and rupee amounts are illustrations</td></tr><tr><td>No earnings evidence</td><td><span class="st bad">"money making" cover</span></td><td>Title promises income; slides show none</td></tr><tr><td>Headline overreach</td><td><span class="st warn">"do the same jobs"</span></td><td>Krita, Penpot and OpenCut are not like-for-like with Photoshop, Illustrator, Premiere</td></tr><tr><td>Open-core licences</td><td><span class="st warn">Papermark, Stirling-PDF</span></td><td>Part of the code is commercial or proprietary</td></tr><tr><td>Author did not test</td><td><span class="st warn">buildwithneej</span></td><td>Slide 12: "I don't know how good Zed is yet"</td></tr><tr><td>Engagement funnel</td><td><span class="st warn">comment REPO</span></td><td>Not actioned</td></tr><tr><td>Star counts unchecked</td><td><span class="st warn">all</span></td><td>GitHub API not reachable for these repos from this session</td></tr></tbody></table></div></section>
+
+<section><h2>5. Prompts to copy</h2>
+<div class="prompt"><b>Game Studios (after cloning the repo and opening Claude Code in it)</b><pre>/start</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>agent-desktop (after npm install -g agent-desktop)</b><pre>agent-desktop status</pre><button type="button">Copy</button></div>
+<div class="prompt"><b>Scrapling install</b><pre>pip install &quot;scrapling[fetchers]&quot;</pre><button type="button">Copy</button></div></section>
+
+<section><h2>6. Not done</h2><ul>
+<li>Nothing installed, cloned, hosted, scraped or sent; no comment ("REPO"), follow or DM.</li>
+<li>Agent Archive: no answer yet. Its server returned "Payment required" (402) last time I checked.</li></ul></section>
+<footer>Licences read from raw repo files on 2026-11-29. Counts are the slides'.</footer></main>
+<script>
+document.querySelectorAll('.prompt button').forEach(function(b){b.addEventListener('click',function(){
+ var t=b.parentNode.querySelector('pre');var s=t.textContent;
+ function sel(){var r=document.createRange();r.selectNodeContents(t);var g=getSelection();g.removeAllRanges();g.addRange(r);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},sel)}else{sel()}
+})});
+</script>

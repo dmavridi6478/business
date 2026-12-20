@@ -1,0 +1,84 @@
+<title>Batch 121 Intake Report</title>
+<style>
+  /* Layout: single-column formal report, 880px measure; tables scroll inside their own wrappers.
+     Palette: ink-blue neutrals, one deep teal accent, semantic green/amber/red for status only.
+     Type: Aptos (the owner's house font) with system fallbacks; title 32pt, headings 14pt, body 11pt. */
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2330; --muted: #5a6577; --line: #d9dee6;
+    --accent: #0f5d6b; --accent-soft: #e2f0f2;
+    --ok: #17703a; --ok-bg: #e3f3e8; --warn: #8a5a00; --warn-bg: #fbefd3; --bad: #a11d2a; --bad-bg: #fbe3e5;
+    --code-bg: #eef1f5;
+    --font: Aptos, "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    --mono: ui-monospace, "SF Mono", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #11161e; --surface: #181f2a; --fg: #e6eaf0; --muted: #9aa5b6; --line: #2c3646;
+      --accent: #6cc3d1; --accent-soft: #17323a;
+      --ok: #6fd18f; --ok-bg: #173824; --warn: #f0c261; --warn-bg: #3a2e12; --bad: #ff8d98; --bad-bg: #3d1a1f;
+      --code-bg: #0e131a; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #11161e; --surface: #181f2a; --fg: #e6eaf0; --muted: #9aa5b6; --line: #2c3646;
+    --accent: #6cc3d1; --accent-soft: #17323a;
+    --ok: #6fd18f; --ok-bg: #173824; --warn: #f0c261; --warn-bg: #3a2e12; --bad: #ff8d98; --bad-bg: #3d1a1f;
+    --code-bg: #0e131a; color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 11pt; line-height: 1.55; padding-inline: 16px; padding-block: 28px 64px; }
+  main { max-width: 880px; margin-inline: auto; display: flex; flex-direction: column; gap: 28px; }
+  header { display: flex; flex-direction: column; gap: 8px; border-bottom: 2px solid var(--accent); padding-bottom: 18px; }
+  .eyebrow { font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 32pt; line-height: 1.1; margin: 0; font-weight: 700; text-wrap: balance; }
+  h2 { font-size: 14pt; margin: 0 0 10px; font-weight: 700; color: var(--accent); text-wrap: balance; }
+  p { margin: 0 0 10px; max-width: 75ch; }
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px 22px; min-width: 0; }
+  .lede { font-size: 11pt; color: var(--muted); max-width: 70ch; margin: 0; }
+  .truth { border-left: 4px solid var(--bad); background: var(--bad-bg); padding: 12px 16px; border-radius: 0 6px 6px 0; }
+  .truth p:last-child { margin-bottom: 0; }
+  .tw { overflow-x: auto; margin-block: 8px 4px; border: 1px solid var(--line); border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 10pt; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--fg); font-weight: 700; font-size: 9.5pt; }
+  tr:last-child td { border-bottom: 0; }
+  td.l, th.l { text-align: center; } /* house rule: table content aligned top and centre */
+  .st { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 9pt; font-weight: 700; white-space: nowrap; }
+  .st.ok { background: var(--ok-bg); color: var(--ok); } .st.warn { background: var(--warn-bg); color: var(--warn); } .st.bad { background: var(--bad-bg); color: var(--bad); }
+  .sw { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-block: 8px; }
+  .sw div { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; font-size: 9pt; text-align: center; }
+  .sw i { display: block; height: 44px; }
+  .sw span { display: block; padding: 4px 6px; font-family: var(--mono); }
+  .prompt { position: relative; margin-block: 10px; }
+  .prompt pre { margin: 0; white-space: pre-wrap; background: var(--code-bg); border: 1px solid var(--line); border-radius: 4px; padding: 12px 84px 12px 12px; font-family: var(--mono); font-size: 9.5pt; line-height: 1.5; }
+  .prompt b { display: block; font-family: var(--font); font-size: 10pt; margin-bottom: 4px; }
+  .prompt button { position: absolute; top: 30px; right: 8px; font: inherit; font-size: 9pt; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); cursor: pointer; }
+  .prompt button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  ul { margin: 0 0 10px; padding-left: 20px; } li { margin-bottom: 4px; max-width: 75ch; }
+  code { font-family: var(--mono); font-size: 9.5pt; background: var(--code-bg); padding: 1px 4px; border-radius: 3px; }
+  footer { color: var(--muted); font-size: 9.5pt; }
+</style><main>
+<header><span class="eyebrow">Intake report · one zip of 28 images · 4 December 2026</span>
+<h1>Batch 121 Intake Report</h1>
+<p class="lede">Two TikTok carousels: @your.aimentor "10 GitHub repos scaling up in power" and @handlytech "15 free AI tools". All 28 images were read; I read the licence of each repo from its own file.</p></header>
+
+<section><h2>1. The uncomfortable part</h2><div class="truth">
+<p><b>The "free" in the handlytech title does not hold up on its own slides.</b> The Duck.ai menu says some models "hit limits sooner", Firefly shows a Pro upsell, Adobe Podcast asks you to sign up. These are free tiers with limits.</p>
+<p><b>Five tools copy voices, faces or websites.</b> Chatterbox, Unmute, Vozo and Sesame work with real voices. Same rebuilds any website you point it at. Without consent or the right to copy, that is a legal risk, not a productivity tip.</p>
+<p><b>The Paperclip slide carries Superpowers' description</b> word for word, and a similarly named look-alike repo exists. Check the owner before installing.</p></div></section>
+
+<section><h2>2. What I built</h2><ul>
+<li><code>your-aimentor-10-github-repos-scaling-up-in-power</code>: ten repos with licences from repo files and cautions.</li>
+<li><code>handlytech-15-free-ai-tools-with-real-limits</code>: fifteen web tools with each slide's claim and the limit or consent risk the slide leaves out.</li></ul>
+<p>No command, template or theme was created. Nothing in these images is a prompt or a design asset.</p></section>
+
+<section><h2>3. Repo ledger (licence read from the repo file)</h2>
+<div class="tw"><table><thead><tr><th>Repo</th><th>Slide stars</th><th>Licence</th><th>Status here</th><th>Note</th></tr></thead><tbody><tr><td>yt-dlp/yt-dlp</td><td>211k</td><td>Unlicense</td><td><span class="st ok">already here</span></td><td>Copyright and platform terms</td></tr><tr><td>blader/humanizer</td><td>75k</td><td>MIT</td><td><span class="st ok">already here</span></td><td>Rewrites AI-sounding text</td></tr><tr><td>obra/superpowers</td><td>329k</td><td>MIT</td><td><span class="st ok">already here</span></td><td>Engineering workflows for coding agents</td></tr><tr><td>resemble-ai/chatterbox</td><td>28k</td><td>MIT</td><td><span class="st ok">already here</span></td><td>Voice cloning needs consent</td></tr><tr><td>OpenMontageInc/OpenMontage</td><td>84k</td><td>AGPL-3.0</td><td><span class="st ok">already here</span></td><td>Calls paid provider APIs</td></tr><tr><td>paperclipai/paperclip</td><td>118k</td><td>MIT</td><td><span class="st ok">already here</span></td><td>Slide text copied from Superpowers; look-alike repo exists</td></tr><tr><td>ollama/ollama</td><td>188k</td><td>MIT</td><td><span class="st ok">already here</span></td><td>Local models</td></tr><tr><td>heygen-com/hyperframes</td><td>92k</td><td>Apache-2.0</td><td><span class="st ok">already here</span></td><td>HTML to MP4</td></tr><tr><td>cjpais/Handy</td><td>41k</td><td>MIT</td><td><span class="st warn">new</span></td><td>Local voice-to-text</td></tr><tr><td>cathrynlavery/diagram-design</td><td>75k</td><td>MIT</td><td><span class="st ok">already here</span></td><td>Diagrams for architectures</td></tr><tr><td>kyutai-labs/unmute</td><td>n/a</td><td>MIT</td><td><span class="st warn">new</span></td><td>Open-source voice chat (tool 15 on the other carousel)</td></tr></tbody></table></div></section>
+
+<section><h2>4. Source problems</h2>
+<div class="tw"><table><thead><tr><th>Problem</th><th>Where</th><th>Effect</th></tr></thead><tbody><tr><td>Copied description</td><td><span class="st bad">your.aimentor slide 6</span></td><td>Paperclip slide repeats the Superpowers text</td></tr><tr><td>Look-alike repo</td><td><span class="st warn">Paperclip</span></td><td>agencyenterprise/paperclip-ai has similar wording; use paperclipai/paperclip</td></tr><tr><td>Title contradicts slides</td><td><span class="st warn">handlytech "free"</span></td><td>Slides show limits, upsells and sign-ups</td></tr><tr><td>Consent risk</td><td><span class="st bad">tools 4, 6, 15 and Chatterbox</span></td><td>Voice and face cloning without permission</td></tr><tr><td>Copying risk</td><td><span class="st bad">Same (tool 8)</span></td><td>Rebuilding another site can breach copyright and terms</td></tr><tr><td>Star counts drift</td><td><span class="st warn">Superpowers, Humanizer</span></td><td>329k vs 322K, 75k vs 71.2K across carousels</td></tr><tr><td>Engagement funnel</td><td><span class="st warn">"link in my bio"</span></td><td>Not followed</td></tr></tbody></table></div></section>
+
+<section><h2>5. Not done</h2><ul>
+<li>Nothing installed, downloaded, signed up for or tested; no follow.</li>
+<li>Web addresses for the 15 tools are not on the slides and were not verified.</li></ul></section>
+<footer>Licences read from raw repo files on 2026-12-04. Stars and claims are the slides'.</footer></main>
