@@ -17,7 +17,7 @@ Licences were read from each repo's own file on 2026-12-20. Owner paths for Kand
 | File Converter | Right-click convert or compress in Windows Explorer | Tichau/FileConverter (inferred) | GPL-3.0 | Windows only |
 
 ## B. @tech.reef "5 GitHub projects they don't want you to know about"
-Only four repos appear in the images I have (the fifth slide set shows a Sharktech ad); the title's "they don't want you to know" is bait for popular, well-known repos.
+All five repos appear, followed by a Sharktech ad slide; the title's "they don't want you to know" is bait for popular, well-known repos.
 | Repo | Slide says | Licence (file) | Catch |
 |---|---|---|---|
 | ghostfolio/ghostfolio | Open-source wealth tracker; self-host free or pay for cloud | AGPL-3.0 | Holds your portfolio data; secure the server |
