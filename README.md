@@ -6237,3 +6237,17 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 **Source problems:** "10x" is unmeasured; star counts drift between carousels; Agent Reach's "zero API fees" is partial and some channels need logins or cookies; REA is reverse engineering with legal exposure; the 489k count was not re-checked.
 
 **Not done:** nothing installed, downloaded or run; no follows; no command, template or theme.
+
+## Batch 123 — one zip of 20 images and one video (20 December 2026)
+
+**Report:** Batch 123 Intake Report (`Artifacts/business/batch-127-intake-report.html`; the published link is in the pull request).
+
+**Sources:** @palidev21 "5 GitHub projects worth installing", @tech.reef "5 GitHub projects they don't want you to know about" (with a Sharktech VPS ad), @thoughtframeorg "4 places to read millions of books for free", and the @skilltree69 video "142 AI agents run this entire company".
+
+**Added:** skill `free-tools-and-books-three-carousels-skilltree-142-agents`. Licences for ten repos read from their files (Apache-2.0, MIT, CC0, GPL-3.0 and AGPL-3.0).
+
+**Already existed, not duplicated:** LocalSend, Readest, Screenity, Ghostfolio, Nextcloud and Standard Ebooks appear in earlier skills.
+
+**Source problems:** the video is a comment-for-link funnel with "illustrative numbers" and seven groups that sum to 136, not 142; "they don't want you to know" is bait; one slide is a VPS ad; the File Converter owner was inferred; five repos are AGPL or GPL.
+
+**Not done:** nothing installed, hosted, bought or run; no follows; no command, template or theme.
