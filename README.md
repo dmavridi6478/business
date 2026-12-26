@@ -6233,3 +6233,17 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 **Source problems:** RTK hooks into the shell and its README installer points at a different branch than the default; the "60-90%" saving is the author's claim; star totals disagree on the video; app prices are from slides.
 
 **Not done:** video audio not transcribed; anatomy and Noura sources unverified; nothing cloned or run; `.mcp.json` unchanged.
+
+## Batch 131 — Kapso WhatsApp carousel, 30 security tools, 5 trending repos, books-into-skills video (files numbered 131; 26 December 2026)
+
+**Sources:** @promptifex "Give Claude a WhatsApp number" (8 of 9 slides; slide 9 missing), @your.aimentor "Ethical Hacking Teams to Install in Claude" (cover plus 5 team slides), @githubnews "5 GitHub repos blowing up right now" (7 slides), @p.sabbagh "Make Claude read books" (48 s video, audio not transcribed).
+
+**Added:** skills `kapso-whatsapp-claude-agent-nov2026`, `claude-security-teams-thirty-tools-nov2026`, `github-trending-five-and-books-to-skills-dec2026`; commands `/whatsapp-agent-plan`, `/security-team-pick`. No template, theme, workflow or agent (none warranted).
+
+**Checked:** Kapso pricing, domain and npm package read live; about 30 repos confirmed with `git ls-remote` and licences read from root files.
+
+**Already existed, not duplicated:** Cybersecurity Skills (817), garak, Snyk Agent Scan, Promptfoo, ClickHouse, ai-engineering-hub, data-engineering-zoomcamp.
+
+**Source problems:** the security slides give names and stars but no links, so owner/repo is a best match and six cards are unmatched or ambiguous (Kali MCP, VirusTotal official, Pentest Agents, Bug Bounty Prompts, Pentest AI Agents, CVE MCP); no star count could be verified; `gokapso/agent-skills` has no licence file; Eta is GPL-3.0 and sends phone data to your chosen model; Binary Ninja MCP is GPL-3.0 and Trail of Bits skills are CC BY-SA 4.0; WhatsApp templates, Meta fees and consent are not on the Kapso slides.
+
+**Not done:** nothing cloned, installed, sent or run; `.mcp.json` unchanged.
