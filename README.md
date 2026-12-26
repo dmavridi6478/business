@@ -6244,6 +6244,6 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 
 **Already existed, not duplicated:** Cybersecurity Skills (817), garak, Snyk Agent Scan, Promptfoo, ClickHouse, ai-engineering-hub, data-engineering-zoomcamp.
 
-**Source problems:** the security slides give names and stars but no links, so owner/repo is a best match and six cards are unmatched or ambiguous (Kali MCP, VirusTotal official, Pentest Agents, Bug Bounty Prompts, Pentest AI Agents, CVE MCP); no star count could be verified; `gokapso/agent-skills` has no licence file; Eta is GPL-3.0 and sends phone data to your chosen model; Binary Ninja MCP is GPL-3.0 and Trail of Bits skills are CC BY-SA 4.0; WhatsApp templates, Meta fees and consent are not on the Kapso slides.
+**Source problems:** the security slides give names and stars but no links, so owner/repo is a best match and two cards stay ambiguous (Pentest AI Agents, CVE MCP; the other four were resolved in a second pass); no star count could be verified; `gokapso/agent-skills` has no licence file; Eta is GPL-3.0 and sends phone data to your chosen model; Binary Ninja MCP is GPL-3.0 and Trail of Bits skills are CC BY-SA 4.0; WhatsApp templates, Meta fees and consent are not on the Kapso slides.
 
 **Not done:** nothing cloned, installed, sent or run; `.mcp.json` unchanged.

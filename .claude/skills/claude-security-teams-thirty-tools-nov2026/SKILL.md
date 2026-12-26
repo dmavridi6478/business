@@ -11,7 +11,7 @@ Command: `/security-team-pick`. Source: six slides from @your.aimentor (cover pl
 
 - Use these only on systems you own or have **written permission** to test. Scanning, exploiting or sniffing someone else's systems can be a criminal offence; unauthorised access is penalised in Greek and EU law. This was not checked against the statutes; take legal advice before any engagement.
 - The slides show star counts as a screenshot. The GitHub API is blocked from this container, so **no star count was verified**. "SkillSpector 29.9k" and "garak 10.5k" are the figures I would trust least until checked.
-- **Owner/repo below is my best match by name.** A repo existing at that path does not prove it is the card's repo. Rows marked "unmatched" or "ambiguous" need you to confirm on GitHub.
+- **Owner/repo below is my best match by name; a second pass on 2026-12-26 resolved Kali MCP, VirusTotal, Pentest Agents and Bug Bounty Prompts.** Two cards remain ambiguous (Pentest AI Agents, CVE MCP Server). A repo existing at that path does not prove it is the card's repo. Rows marked "unmatched" or "ambiguous" need you to confirm on GitHub.
 - Repo existence and default branch came from `git ls-remote`; licences were read from the root LICENSE file on 2026-12-26.
 
 ## Team 1: attack ("runs the pentest")
@@ -22,7 +22,7 @@ Command: `/security-team-pick`. Source: six slides from @your.aimentor (cover pl
 | Claude-Red | `SnailSploit/Claude-Red` | MIT | Library of offensive-security skills |
 | Pentest AI Agents | `0xSteph/pentest-ai-agents` | MIT | Ambiguous: `0xSteph/pentest-ai` also exists (MIT) |
 | Burp AI Agent | `six2dez/burp-ai-agent` | MIT | Burp Suite extension |
-| Kali MCP Server | `k3nn3dy-ai/kali-mcp` | no licence file | Unmatched with confidence; many Kali MCP servers exist |
+| Kali MCP Server | `Wh0am123/MCP-Kali-Server` | MIT | Best match (also packaged by kali.org); other Kali MCP repos exist. Lets a model run terminal commands on Kali |
 | Metasploit MCP | `GH05TCREW/MetasploitMCP` | Apache-2.0 | |
 
 ## Team 2: recon ("maps the target")
@@ -34,7 +34,7 @@ Command: `/security-team-pick`. Source: six slides from @your.aimentor (cover pl
 | MCP for Security | `cyproxio/mcp-for-security` | MIT | Wraps Nmap, SQLMap, FFUF and others |
 | BloodHound MCP | `MorDavid/BloodHound-MCP-AI` | no licence file | Active Directory attack paths: authorised environments only |
 | Shodan MCP | `BurtTheCoder/mcp-shodan` | MIT | Needs a paid Shodan key |
-| VirusTotal MCP | unmatched | n/a | Slide says "Official"; `VirusTotal/vt-mcp` was not found. Files you submit may become visible to VirusTotal customers |
+| VirusTotal MCP | `VirusTotal/virustotal-mcp` | Apache-2.0 | Matches the slide's "Official". Files you submit may become visible to VirusTotal customers |
 
 ## Team 3: reverse ("takes apps apart")
 
@@ -56,8 +56,8 @@ Reverse-engineering software you did not write can breach its licence; check the
 | Cybersecurity Skills (817) | `mukul975/Anthropic-Cybersecurity-Skills` | see `agent-repos-licence-ledger` | Already registered in an earlier batch |
 | Trail of Bits Skills | `trailofbits/skills` | **CC BY-SA 4.0** | ShareAlike: derivatives must carry the same licence |
 | Security Review | `anthropics/claude-code-security-review` | MIT | Anthropic's own GitHub Action for PR review |
-| Pentest Agents (bug bounty) | unmatched | n/a | |
-| Bug Bounty Prompts | unmatched; `shuvonsec/claude-bug-bounty` (MIT) is a guess | n/a | |
+| Pentest Agents (bug bounty) | `H-mmer/pentest-agents` | no licence file | Described as a bug-bounty agent framework for Claude Code and other tools |
+| Bug Bounty Prompts | `mdpsec/bug-bounty-hunting-prompts` | MIT | README calls it legacy, reference only |
 | Semgrep MCP | `semgrep/mcp` | MIT | |
 
 ## Team 5: guard ("protects your Claude")
