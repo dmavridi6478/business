@@ -6247,3 +6247,13 @@ Not done (needs you): plugin installs (`/plugin install paypal@claude-plugins-of
 **Source problems:** the security slides give names and stars but no links, so owner/repo is a best match and two cards stay ambiguous (Pentest AI Agents, CVE MCP; the other four were resolved in a second pass); no star count could be verified; `gokapso/agent-skills` has no licence file; Eta is GPL-3.0 and sends phone data to your chosen model; Binary Ninja MCP is GPL-3.0 and Trail of Bits skills are CC BY-SA 4.0; WhatsApp templates, Meta fees and consent are not on the Kapso slides.
 
 **Not done:** nothing cloned, installed, sent or run; `.mcp.json` unchanged.
+
+## Batch 132 — executive charts, Strategic Prompting, McKinsey 50 skills, GTM & Sales Department (4 images; files numbered 132; 26 December 2026)
+
+**Added:** skill `exec-charts-and-mckinsey-claude-libraries-dec2026`; command `/exec-chart-pick`. No template, theme, workflow, agent or report.
+
+**Already existed:** `data-storytelling`, `executive-presence-8`, `decision-partner`, GTM and McKinsey-style outbound skills and commands.
+
+**Source problems:** "50 skills" tree lists about 38 files; three of four items are gated lead magnets with no repo, price or licence; "McKinsey" is unaffiliated branding; success figures are the sellers' claims; cold email and LinkedIn automation need GDPR and platform-terms checks (Greek rules not checked).
+
+**Not done:** nothing requested, commented on or installed; `.mcp.json` unchanged.
